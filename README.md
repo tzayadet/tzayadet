@@ -113,11 +113,13 @@ Projects focused on building applications, interfaces, utilities and automation 
   <tr>
     <td width="50%" valign="top">
       <p><strong>NEXUS VIEWER</strong></p>
+      <p><img src="https://img.shields.io/badge/JavaScript-1D5789?style=flat-square" alt="JavaScript"/> <img src="https://img.shields.io/badge/Editor-9A4B25?style=flat-square" alt="Editor"/></p>
       <p>Browser-based workspace for writing and previewing HTML, Markdown and JavaScript, with a live rendering panel and console.</p>
       <p><a href="https://tzayadet.github.io/visor/">Live demo</a> · <a href="https://github.com/tzayadet/visor">Repository</a></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>TACTICAL RECRUITING | IT TALENT OPERATIONS</strong></p>
+      <p><img src="https://img.shields.io/badge/Python-1D5789?style=flat-square" alt="Python"/> <img src="https://img.shields.io/badge/Recruiting-6F4598?style=flat-square" alt="Recruiting"/></p>
       <p>IT talent-management prototype with candidate and vacancy workflows, technical-stack matching, CV handling and R/S/T evaluation scoring. Public Python/SQLite source; isolated browser demo with synthetic records.</p>
       <p><a href="https://github.com/tzayadet/TacticalRecruiting">Repository</a> · <a href="https://github.com/tzayadet/TacticalRecruiting/tree/main/rrhh-demo">Demo files</a> · <sub>STATIC DEMO · PAGES CONFIGURATION REQUIRED</sub></p>
     </td>
@@ -125,11 +127,13 @@ Projects focused on building applications, interfaces, utilities and automation 
   <tr>
     <td width="50%" valign="top">
       <p><strong>PASSWORD GENERATOR</strong></p>
+      <p><img src="https://img.shields.io/badge/Web%20Crypto-186A58?style=flat-square" alt="Web Crypto"/> <img src="https://img.shields.io/badge/Passwords-186A58?style=flat-square" alt="Passwords"/></p>
       <p>Client-side password generator using the Web Crypto API. Configurable length, character pools, ambiguity exclusions, bulk generation, clipboard copy and TXT export.</p>
       <p><a href="https://tzayadet.github.io/PassGen/">Live demo</a> · <a href="https://github.com/tzayadet/PassGen">Repository</a></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>CV CYBERPLAYER</strong></p>
+      <p><img src="https://img.shields.io/badge/Portfolio-6F4598?style=flat-square" alt="Portfolio"/> <img src="https://img.shields.io/badge/Terminal-9A4B25?style=flat-square" alt="Terminal"/></p>
       <p>Interactive cybersecurity portfolio and CV with a custom terminal interface, animated elements, audio controls and an embedded operations-style monitor.</p>
       <p><a href="https://tzayadet.github.io/CV_Cyberplayer/">Live demo</a> · <a href="https://github.com/tzayadet/CV_Cyberplayer">Repository</a></p>
     </td>
@@ -137,11 +141,13 @@ Projects focused on building applications, interfaces, utilities and automation 
   <tr>
     <td width="50%" valign="top">
       <p><strong>HTML, MARKDOWN &amp; FILES TO PDF</strong></p>
+      <p><img src="https://img.shields.io/badge/PDF-9A4B25?style=flat-square" alt="PDF"/> <img src="https://img.shields.io/badge/Conversion-9A4B25?style=flat-square" alt="Conversion"/></p>
       <p>Browser-based document converter with batch HTML, Markdown, file and URL input, continuous-page layouts, watermarks, merging and selectable/searchable PDFs. Imported HTML renders in script-disabled sandboxed frames.</p>
       <p><a href="https://tzayadet.github.io/HTML2PDF/">Live demo</a> · <a href="https://github.com/tzayadet/HTML2PDF">Repository</a></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>VIRTUAL PET WIDGET BUILDER</strong></p>
+      <p><img src="https://img.shields.io/badge/HTML-1D5789?style=flat-square" alt="HTML"/> <img src="https://img.shields.io/badge/Widgets-963E64?style=flat-square" alt="Widgets"/></p>
       <p>Configurable virtual companion with care mechanics, progression, achievements and exportable HTML widget.</p>
       <p><a href="https://tzayadet.github.io/Pet-Gen/">Live demo</a> · <a href="https://github.com/tzayadet/Pet-Gen">Repository</a></p>
     </td>
@@ -149,11 +155,13 @@ Projects focused on building applications, interfaces, utilities and automation 
   <tr>
     <td width="50%" valign="top">
       <p><strong>RPaaS · AFFIRMATIVE RESPONSE ENGINE</strong></p>
+      <p><img src="https://img.shields.io/badge/Terminal-9A4B25?style=flat-square" alt="Terminal"/> <img src="https://img.shields.io/badge/Experiment-963E64?style=flat-square" alt="Experiment"/></p>
       <p>Small browser experiment for generating procedural responses with a terminal-style typewriter effect.</p>
       <p><a href="https://tzayadet.github.io/RPaaS-Affirmative-Response-Engine/">Live demo</a> · <a href="https://github.com/tzayadet/RPaaS-Affirmative-Response-Engine">Repository</a></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>BROWSER AUTOMATION UTILITIES</strong></p>
+      <p><img src="https://img.shields.io/badge/JavaScript-1D5789?style=flat-square" alt="JavaScript"/> <img src="https://img.shields.io/badge/Automation-9A4B25?style=flat-square" alt="Automation"/></p>
       <p>Small JavaScript utilities for automating repetitive page interactions and expanding paginated content.</p>
       <p><a href="https://github.com/tzayadet/AutoClick_Navegador">Repository</a></p>
     </td>
@@ -161,11 +169,13 @@ Projects focused on building applications, interfaces, utilities and automation 
   <tr>
     <td width="50%" valign="top">
       <p><strong>CYBER-RECRUIT</strong></p>
+      <p><img src="https://img.shields.io/badge/Recruiting-6F4598?style=flat-square" alt="Recruiting"/> <img src="https://img.shields.io/badge/Simulation-963E64?style=flat-square" alt="Simulation"/></p>
       <p>Recruitment workflow simulator for technical profiles and candidate assessment.</p>
       <p><a href="https://tzayadet.github.io/Cyber-Recruit/">Live demo</a> · <a href="https://github.com/tzayadet/Cyber-Recruit">Repository</a></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>PROFILE ANALYSIS</strong></p>
+      <p><img src="https://img.shields.io/badge/Questionnaire-6F4598?style=flat-square" alt="Questionnaire"/> <img src="https://img.shields.io/badge/Visualization-6F4598?style=flat-square" alt="Visualization"/></p>
       <p>Interactive questionnaire and multidimensional profile visualisation.</p>
       <p><a href="https://tzayadet.github.io/Profile_Analysis/">Live demo</a> · <a href="https://github.com/tzayadet/Profile_Analysis">Repository</a></p>
     </td>
@@ -173,11 +183,13 @@ Projects focused on building applications, interfaces, utilities and automation 
   <tr>
     <td width="50%" valign="top">
       <p><strong>D&amp;D ARCHETYPE</strong></p>
+      <p><img src="https://img.shields.io/badge/D%26D-963E64?style=flat-square" alt="D&amp;D"/> <img src="https://img.shields.io/badge/Questionnaire-6F4598?style=flat-square" alt="Questionnaire"/></p>
       <p>Interactive character assessment with 120 questions, 13 classes and six dimensions.</p>
       <p><a href="https://tzayadet.github.io/DnD-Arquetipo/">Live demo</a> · <a href="https://github.com/tzayadet/DnD-Arquetipo">Repository</a></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>CIPHER VEIL</strong></p>
+      <p><img src="https://img.shields.io/badge/Narrative-963E64?style=flat-square" alt="Narrative"/> <img src="https://img.shields.io/badge/Web-9A4B25?style=flat-square" alt="Web"/></p>
       <p>Interactive narrative and browser-based visual experience.</p>
       <p><a href="https://tzayadet.github.io/Cipher-Veil/">Live demo</a> · <a href="https://github.com/tzayadet/Cipher-Veil">Repository</a></p>
     </td>
@@ -185,11 +197,13 @@ Projects focused on building applications, interfaces, utilities and automation 
   <tr>
     <td width="50%" valign="top">
       <p><strong>SOLDIEROPS</strong></p>
+      <p><img src="https://img.shields.io/badge/Terminal-9A4B25?style=flat-square" alt="Terminal"/> <img src="https://img.shields.io/badge/Simulation-963E64?style=flat-square" alt="Simulation"/></p>
       <p>Interactive tactical companion with a terminal-inspired interface.</p>
       <p><a href="https://tzayadet.github.io/SoldierOps/">Live demo</a> · <a href="https://github.com/tzayadet/SoldierOps">Repository</a></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>C4ISR-GOTCHI</strong></p>
+      <p><img src="https://img.shields.io/badge/Virtual%20Pet-963E64?style=flat-square" alt="Virtual Pet"/> <img src="https://img.shields.io/badge/Simulation-963E64?style=flat-square" alt="Simulation"/></p>
       <p>Virtual-pet concept with tactical simulation and interactive browser mechanics.</p>
       <p><a href="https://tzayadet.github.io/C4ISR-Gotchi/">Live demo</a> · <a href="https://github.com/tzayadet/C4ISR-Gotchi">Repository</a></p>
     </td>
@@ -197,11 +211,13 @@ Projects focused on building applications, interfaces, utilities and automation 
   <tr>
     <td width="50%" valign="top">
       <p><strong>K-9 TACTICAL COMPANION · LOBITO</strong></p>
+      <p><img src="https://img.shields.io/badge/Canvas-1D5789?style=flat-square" alt="Canvas"/> <img src="https://img.shields.io/badge/Virtual%20Pet-963E64?style=flat-square" alt="Virtual Pet"/></p>
       <p>Interactive canine companion built with Canvas and real-time browser interaction.</p>
       <p><a href="https://tzayadet.github.io/Lobito/">Live demo</a> · <a href="https://github.com/tzayadet/Lobito">Repository</a></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>GAME LIBRARY &amp; PROGRESS TRACKER</strong></p>
+      <p><img src="https://img.shields.io/badge/TypeScript-1D5789?style=flat-square" alt="TypeScript"/> <img src="https://img.shields.io/badge/Java-1D5789?style=flat-square" alt="Java"/></p>
       <p>Personal game-library prototype. React/TypeScript frontend build and Java 17/Spring Boot Maven verification pass; authentication and end-to-end integration remain in development.</p>
       <p><a href="https://tzayadet.github.io/GameTracker/">Static preview</a> · <a href="https://github.com/tzayadet/GameTracker">Repository</a></p>
     </td>
@@ -209,11 +225,13 @@ Projects focused on building applications, interfaces, utilities and automation 
   <tr>
     <td width="50%" valign="top">
       <p><strong>DIGIVICE</strong></p>
+      <p><img src="https://img.shields.io/badge/Virtual%20Pet-963E64?style=flat-square" alt="Virtual Pet"/> <img src="https://img.shields.io/badge/Web-9A4B25?style=flat-square" alt="Web"/></p>
       <p>Interactive digital-pet interface inspired by handheld virtual-pet devices.</p>
       <p><a href="https://tzayadet.github.io/Digimon/">Live demo</a> · <a href="https://github.com/tzayadet/Digimon">Repository</a></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>CYBERSEND · WHATSCRON</strong></p>
+      <p><img src="https://img.shields.io/badge/Java-1D5789?style=flat-square" alt="Java"/> <img src="https://img.shields.io/badge/Scheduling-9A4B25?style=flat-square" alt="Scheduling"/></p>
       <p>Java/Spring Boot scheduling prototype with REST API and WebSocket updates. WhatsApp delivery is not implemented; it generates manual wa.me links.</p>
       <p><a href="https://github.com/tzayadet/Cybersend-WhatsCron">Repository</a></p>
     </td>
@@ -225,11 +243,13 @@ Projects focused on building applications, interfaces, utilities and automation 
   <tr>
     <td width="50%" valign="top">
       <p><strong>MATRIX DOWNLOADER</strong></p>
+      <p><img src="https://img.shields.io/badge/Python-1D5789?style=flat-square" alt="Python"/> <img src="https://img.shields.io/badge/Downloads-9A4B25?style=flat-square" alt="Downloads"/></p>
       <p>Python/Tkinter desktop application for managing audio and video downloads from individual URLs and playlists. Supports item selection, output formats, quality settings, collision-safe filenames and a portable Windows build.</p>
       <p><a href="https://github.com/tzayadet/matrix_downloader/blob/main/docs/index.html">Showcase source</a> · <a href="https://github.com/tzayadet/matrix_downloader">Repository</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>TRANSCRIPTOR MATRIX</strong></p>
+      <p><img src="https://img.shields.io/badge/Whisper-6F4598?style=flat-square" alt="Whisper"/> <img src="https://img.shields.io/badge/Transcription-9A4B25?style=flat-square" alt="Transcription"/></p>
       <p>Local audio/video transcription desktop application powered by OpenAI Whisper. Runs on the user's machine without per-minute API fees; supports transcription or English translation and TXT, SRT, VTT and JSON exports.</p>
       <p><sub>PRIVATE REPOSITORY</sub></p>
     </td>
@@ -237,11 +257,13 @@ Projects focused on building applications, interfaces, utilities and automation 
   <tr>
     <td width="50%" valign="top">
       <p><strong>FILE ANALYZER PRO</strong></p>
+      <p><img src="https://img.shields.io/badge/Python-1D5789?style=flat-square" alt="Python"/> <img src="https://img.shields.io/badge/File%20Analysis-9A4B25?style=flat-square" alt="File Analysis"/></p>
       <p>Python desktop utility for advanced file search and filtering, content matching, SHA-256 duplicate detection, disk-usage analysis, error reporting and CSV export.</p>
       <p><a href="https://github.com/tzayadet/AnalizadorArchivos/blob/main/docs/index.html">Showcase source</a> · <sub>PAGES ACTIVATION PENDING</sub> · <a href="https://github.com/tzayadet/AnalizadorArchivos">Repository</a></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>INTEGRITY CHECKER</strong></p>
+      <p><img src="https://img.shields.io/badge/Python-1D5789?style=flat-square" alt="Python"/> <img src="https://img.shields.io/badge/Integrity-186A58?style=flat-square" alt="Integrity"/></p>
       <p>Python desktop application for validating file and video integrity through structural container checks, full FFmpeg decoding, MD5/SHA-1/SHA-256 hashes and expected-size comparison. Exports CSV and TXT reports.</p>
       <p><sub>PRIVATE REPOSITORY</sub></p>
     </td>
@@ -249,6 +271,7 @@ Projects focused on building applications, interfaces, utilities and automation 
   <tr>
     <td colspan="2" valign="top">
       <p><strong>GAME TRANSLATOR</strong></p>
+      <p><img src="https://img.shields.io/badge/Python-1D5789?style=flat-square" alt="Python"/> <img src="https://img.shields.io/badge/Localization-9A4B25?style=flat-square" alt="Localization"/></p>
       <p>Python game-localization toolkit for structured dialogue files, offline translation, dry-run previews, backup/restore and preservation of existing language files.</p>
       <p><a href="https://github.com/tzayadet/GameTranslator/blob/main/docs/index.html">Showcase source</a> · <a href="https://github.com/tzayadet/GameTranslator">Repository</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
     </td>
@@ -261,11 +284,13 @@ Projects focused on building applications, interfaces, utilities and automation 
   <tr>
     <td width="50%" valign="top">
       <p><strong>Development project index</strong></p>
+      <p><img src="https://img.shields.io/badge/Development-9A4B25?style=flat-square" alt="Development"/></p>
       <p>Directory of standalone programming projects and their demos; historical copies are archival only.</p>
       <p><a href="https://github.com/tzayadet/Desarrollo">Repository</a></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>Python Projects</strong></p>
+      <p><img src="https://img.shields.io/badge/Python-1D5789?style=flat-square" alt="Python"/> <img src="https://img.shields.io/badge/Automation-9A4B25?style=flat-square" alt="Automation"/></p>
       <p>Python utilities, desktop applications and automation.</p>
       <p><a href="https://github.com/tzayadet/Python">Repository</a> · <a href="https://github.com/tzayadet/Python/tree/main/docs">Showcase source</a> · <sub>PAGES ACTIVATION PENDING</sub> · Includes the <a href="https://github.com/tzayadet/Python/blob/main/comparador_documentos.py">document comparator</a> and <a href="https://github.com/tzayadet/Python/blob/main/python_to_exe_gui.py">Python-to-EXE GUI</a></p>
     </td>
@@ -273,11 +298,13 @@ Projects focused on building applications, interfaces, utilities and automation 
   <tr>
     <td width="50%" valign="top">
       <p><strong>Java Projects</strong></p>
+      <p><img src="https://img.shields.io/badge/Java-1D5789?style=flat-square" alt="Java"/> <img src="https://img.shields.io/badge/OOP-525E72?style=flat-square" alt="OOP"/></p>
       <p>Java programming, object-oriented programming and <a href="https://github.com/tzayadet/Java/tree/main/DAM">DAM coursework</a>.</p>
       <p><a href="https://github.com/tzayadet/Java">Repository</a> · <a href="https://github.com/tzayadet/Java/tree/main/docs">Showcase source</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>SQL Practice</strong></p>
+      <p><img src="https://img.shields.io/badge/SQL-1D5789?style=flat-square" alt="SQL"/> <img src="https://img.shields.io/badge/Practice-525E72?style=flat-square" alt="Practice"/></p>
       <p>SQL fundamentals and query practice.</p>
       <p><a href="https://github.com/tzayadet/SQL-Basics">Repository</a> · <a href="https://github.com/tzayadet/SQL-Basics/blob/main/docs/index.html">Showcase source</a> · <sub>PAGES ACTIVATION PENDING</sub> · <a href="https://github.com/tzayadet/SQL-Police-Department">Police Department exercises</a> · <a href="https://github.com/tzayadet/SQL-Lost-at-SQL">Lost at SQL solutions</a></p>
     </td>
@@ -285,11 +312,13 @@ Projects focused on building applications, interfaces, utilities and automation 
   <tr>
     <td width="50%" valign="top">
       <p><strong>Codewars</strong></p>
+      <p><img src="https://img.shields.io/badge/Katas-525E72?style=flat-square" alt="Katas"/></p>
       <p>Programming kata solutions.</p>
       <p><a href="https://github.com/tzayadet/Codewars">Repository</a> · <a href="https://github.com/tzayadet/Codewars/tree/main/docs">Showcase source</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>Bash / Linux</strong></p>
+      <p><img src="https://img.shields.io/badge/Bash-1D5789?style=flat-square" alt="Bash"/> <img src="https://img.shields.io/badge/Linux-1D5789?style=flat-square" alt="Linux"/></p>
       <p>Shell scripting and Linux practice.</p>
       <p><a href="https://github.com/tzayadet/Bash-Linux">Repository</a> · <a href="https://github.com/tzayadet/Bash-Linux/blob/main/docs/index.html">Showcase source</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
     </td>
@@ -297,11 +326,13 @@ Projects focused on building applications, interfaces, utilities and automation 
   <tr>
     <td width="50%" valign="top">
       <p><strong>Python to EXE Converter</strong></p>
+      <p><img src="https://img.shields.io/badge/Batch-1D5789?style=flat-square" alt="Batch"/> <img src="https://img.shields.io/badge/Packaging-9A4B25?style=flat-square" alt="Packaging"/></p>
       <p>Windows Batch utility for packaging Python scripts with PyInstaller.</p>
       <p><a href="https://github.com/tzayadet/Shell-Batch">Repository</a> · <a href="https://github.com/tzayadet/Shell-Batch/blob/main/docs/index.html">Showcase source</a></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>Web Audio &amp; Interactive Experiments</strong></p>
+      <p><img src="https://img.shields.io/badge/JavaScript-1D5789?style=flat-square" alt="JavaScript"/> <img src="https://img.shields.io/badge/Audio-9A4B25?style=flat-square" alt="Audio"/></p>
       <p>Browser-based audio synthesis, interfaces and JavaScript experiments.</p>
       <p><a href="https://github.com/tzayadet/JavaScript">Repository</a></p>
     </td>
@@ -324,6 +355,7 @@ Projects focused on security assessment, intelligence, defensive engineering, co
   <tr>
     <td colspan="2" valign="top">
       <p><strong>ATENEA · LOCAL LLM WORKBENCH</strong></p>
+      <p><img src="https://img.shields.io/badge/LLM-6F4598?style=flat-square" alt="LLM"/> <img src="https://img.shields.io/badge/Local%20AI-6F4598?style=flat-square" alt="Local AI"/></p>
       <p>Local LLM configuration and experimentation with Ollama, Docker, Qwen and WhiteRabbitNeo, alongside a custom AI assistant prototype developed from scratch for technical workflows, cybersecurity research and automation.</p>
       <p><sub>ACTIVE DEVELOPMENT · PRIVATE PROJECT</sub></p>
     </td>
@@ -336,11 +368,13 @@ Projects focused on security assessment, intelligence, defensive engineering, co
   <tr>
     <td width="50%" valign="top">
       <p><strong>HONEYRECRUITING CYBER ASSESSMENT LAB</strong></p>
+      <p><img src="https://img.shields.io/badge/Flask-1D5789?style=flat-square" alt="Flask"/> <img src="https://img.shields.io/badge/Honeypot-186A58?style=flat-square" alt="Honeypot"/></p>
       <p>Cybersecurity recruitment honeypot built with Flask. A static overview is published; the Flask backend runs separately. Conversational bots assess security knowledge through keyword analysis, skill-level scoring and interaction analytics.</p>
       <p><a href="https://tzayadet.github.io/HoneyRecruitingCyber/">PROJECT OVERVIEW</a> · <a href="https://github.com/tzayadet/HoneyRecruitingCyber">SOURCE · FLASK APPLICATION</a></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>SOC EVENT SIMULATION DASHBOARD</strong></p>
+      <p><img src="https://img.shields.io/badge/Java-1D5789?style=flat-square" alt="Java"/> <img src="https://img.shields.io/badge/SOC-186A58?style=flat-square" alt="SOC"/></p>
       <p>SOC-style dashboard simulator with synthetic events and a separately runnable Java/Spring SSE backend. It does not process real telemetry or produce live detections.</p>
       <p><a href="https://tzayadet.github.io/CyberOps-Monitor/">Live demo</a> · <a href="https://github.com/tzayadet/CyberOps-Monitor">Repository</a></p>
     </td>
@@ -348,11 +382,13 @@ Projects focused on security assessment, intelligence, defensive engineering, co
   <tr>
     <td width="50%" valign="top">
       <p><strong>ENS BLACKOUT</strong></p>
+      <p><img src="https://img.shields.io/badge/ENS-186A58?style=flat-square" alt="ENS"/> <img src="https://img.shields.io/badge/Simulation-963E64?style=flat-square" alt="Simulation"/></p>
       <p>Interactive ENS training simulator with illustrative controls, synthetic evidence and simplified risk scenarios. Not a compliance assessment tool.</p>
       <p><a href="https://tzayadet.github.io/ENS_Blackout/">Live demo</a> · <a href="https://github.com/tzayadet/ENS_Blackout">Repository</a></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>RISKALYST PROFESSIONAL</strong></p>
+      <p><img src="https://img.shields.io/badge/Streamlit-1D5789?style=flat-square" alt="Streamlit"/> <img src="https://img.shields.io/badge/Risk-186A58?style=flat-square" alt="Risk"/></p>
       <p>Private Streamlit risk-analysis prototype with asset and dependency modelling, impact scoring, safeguards and reporting. ENS score bands are provisional application heuristics, not official thresholds.</p>
       <p><sub>PRIVATE REPOSITORY · DEMO NOT PUBLIC</sub></p>
     </td>
@@ -360,6 +396,7 @@ Projects focused on security assessment, intelligence, defensive engineering, co
   <tr>
     <td colspan="2" valign="top">
       <p><strong>ENS IMPLEMENTATION TERMINAL</strong></p>
+      <p><img src="https://img.shields.io/badge/ENS-186A58?style=flat-square" alt="ENS"/> <img src="https://img.shields.io/badge/Compliance-186A58?style=flat-square" alt="Compliance"/></p>
       <p>Practical ENS implementation workflow covering scope, categorisation, risk analysis, measures, Statement of Applicability and compliance follow-up. Local browser storage with backup/export support.</p>
       <p><sub>PRIVATE REPOSITORY · DEMO NOT PUBLIC</sub></p>
     </td>
@@ -372,11 +409,13 @@ Projects focused on security assessment, intelligence, defensive engineering, co
   <tr>
     <td width="50%" valign="top">
       <p><strong>OSINT ASSET COLLECTION WORKBENCH</strong></p>
+      <p><img src="https://img.shields.io/badge/Python-1D5789?style=flat-square" alt="Python"/> <img src="https://img.shields.io/badge/OSINT-186A58?style=flat-square" alt="OSINT"/></p>
       <p>Python utility for collecting publicly accessible website assets with file-type filtering and controlled downloads. The browser experiment uses direct CORS-enabled requests and a locally hosted ZIP library; it does not use third-party CORS proxies.</p>
       <p><a href="https://tzayadet.github.io/OSINT-Asset-Extractor/">Web demo</a> · <a href="https://github.com/tzayadet/OSINT-Asset-Extractor">Repository</a></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>DNS INTELLIGENCE &amp; ENRICHMENT</strong></p>
+      <p><img src="https://img.shields.io/badge/DNS-186A58?style=flat-square" alt="DNS"/> <img src="https://img.shields.io/badge/OSINT-186A58?style=flat-square" alt="OSINT"/></p>
       <p>Dual-stack IPv4/IPv6 DNS and reverse-DNS enrichment with IDNA normalization. CLI and Docker.</p>
       <p><a href="https://github.com/tzayadet/OSINT-Correlator/blob/main/docs/index.html">Showcase source</a> · <a href="https://github.com/tzayadet/OSINT-Correlator">Repository</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
     </td>
@@ -384,11 +423,13 @@ Projects focused on security assessment, intelligence, defensive engineering, co
   <tr>
     <td width="50%" valign="top">
       <p><strong>IaC SECRET SCANNER</strong></p>
+      <p><img src="https://img.shields.io/badge/IaC-1D5789?style=flat-square" alt="IaC"/> <img src="https://img.shields.io/badge/Secrets-186A58?style=flat-square" alt="Secrets"/></p>
       <p>Heuristic detection of exposed credentials and private keys in infrastructure and configuration files. Symlinks are excluded.</p>
       <p><a href="https://github.com/tzayadet/Escaner-IaC/blob/main/docs/index.html">Showcase source</a> · <a href="https://github.com/tzayadet/Escaner-IaC">Repository</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>FORENSIC FILE INTEGRITY</strong></p>
+      <p><img src="https://img.shields.io/badge/DFIR-186A58?style=flat-square" alt="DFIR"/> <img src="https://img.shields.io/badge/Integrity-186A58?style=flat-square" alt="Integrity"/></p>
       <p>SHA-256 file inventory and UTC metadata for verified evidence copies. Symlink-safe; not an acquisition or chain-of-custody platform.</p>
       <p><a href="https://github.com/tzayadet/Toolkit-Forense/blob/main/docs/index.html">Showcase source</a> · <a href="https://github.com/tzayadet/Toolkit-Forense">Repository</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
     </td>
@@ -396,11 +437,13 @@ Projects focused on security assessment, intelligence, defensive engineering, co
   <tr>
     <td width="50%" valign="top">
       <p><strong>SSH DECEPTION LAB</strong></p>
+      <p><img src="https://img.shields.io/badge/SSH-186A58?style=flat-square" alt="SSH"/> <img src="https://img.shields.io/badge/Honeypot-186A58?style=flat-square" alt="Honeypot"/></p>
       <p>Python/Paramiko SSH honeypot for controlled lab environments, with authentication-event logging and safe handling of interactive and exec requests.</p>
       <p><a href="https://tzayadet.github.io/Honeypot-SSH/">Project demo</a> · <a href="https://github.com/tzayadet/Honeypot-SSH">Repository</a></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>C2-LITE LAB</strong></p>
+      <p><img src="https://img.shields.io/badge/C2-186A58?style=flat-square" alt="C2"/> <img src="https://img.shields.io/badge/Simulation-963E64?style=flat-square" alt="Simulation"/></p>
       <p>Loopback-only client/server simulation with authenticated polling and a fixed status task. No shell execution or remote command capability.</p>
       <p><a href="https://github.com/tzayadet/C2-Light/blob/main/docs/index.html">Showcase source</a> · <a href="https://github.com/tzayadet/C2-Light">Repository</a> · <sub>PAGES WORKFLOW · DEPLOYMENT NOT YET VERIFIED</sub></p>
     </td>
@@ -408,6 +451,7 @@ Projects focused on security assessment, intelligence, defensive engineering, co
   <tr>
     <td colspan="2" valign="top">
       <p><strong>JSONL DETECTION ENGINE</strong></p>
+      <p><img src="https://img.shields.io/badge/JSONL-1D5789?style=flat-square" alt="JSONL"/> <img src="https://img.shields.io/badge/Detection-186A58?style=flat-square" alt="Detection"/></p>
       <p>Lightweight YAML/regex detection over JSON Lines events. Educational prototype, not a SIEM or full Sigma implementation.</p>
       <p><a href="https://github.com/tzayadet/Pipeline-de-Logs">Repository</a> · <a href="https://github.com/tzayadet/Pipeline-de-Logs/blob/main/docs/index.html">Showcase source</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
     </td>
@@ -420,11 +464,13 @@ Projects focused on security assessment, intelligence, defensive engineering, co
   <tr>
     <td width="50%" valign="top">
       <p><strong>CTF Write-ups &amp; Labs</strong></p>
+      <p><img src="https://img.shields.io/badge/CTF-525E72?style=flat-square" alt="CTF"/> <img src="https://img.shields.io/badge/Write--ups-525E72?style=flat-square" alt="Write-ups"/></p>
       <p>Practical notes and challenge write-ups.</p>
       <p><a href="https://github.com/tzayadet/CTF">Repository</a> · <a href="https://github.com/tzayadet/CTF/blob/main/docs/index.html">Showcase source</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>Glass Sentinel · Threat-Hunting Lab</strong></p>
+      <p><img src="https://img.shields.io/badge/Python-1D5789?style=flat-square" alt="Python"/> <img src="https://img.shields.io/badge/Threat%20Hunting-186A58?style=flat-square" alt="Threat Hunting"/></p>
       <p>Python detection exercise correlating failed logins with unapproved data exports; includes synthetic data and automated tests.</p>
       <p><a href="https://github.com/tzayadet/Threat-Hunting-_GLASS-SENTINEL">Repository</a> · <a href="https://github.com/tzayadet/Threat-Hunting-_GLASS-SENTINEL/blob/main/docs/index.html">Showcase source</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
     </td>
@@ -432,11 +478,13 @@ Projects focused on security assessment, intelligence, defensive engineering, co
   <tr>
     <td width="50%" valign="top">
       <p><strong>IaC Secret Scanner</strong></p>
+      <p><img src="https://img.shields.io/badge/IaC-1D5789?style=flat-square" alt="IaC"/> <img src="https://img.shields.io/badge/Secrets-186A58?style=flat-square" alt="Secrets"/></p>
       <p>Heuristic scanner for exposed credentials and private keys in infrastructure and configuration files.</p>
       <p><a href="https://github.com/tzayadet/Escaner-IaC">Repository</a> · <a href="https://github.com/tzayadet/Escaner-IaC/blob/main/docs/index.html">Showcase source</a></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>JSONL Detection Engine</strong></p>
+      <p><img src="https://img.shields.io/badge/JSONL-1D5789?style=flat-square" alt="JSONL"/> <img src="https://img.shields.io/badge/Detection-186A58?style=flat-square" alt="Detection"/></p>
       <p>YAML/regex rules applied to JSONL events; a compact detection-engineering prototype.</p>
       <p><a href="https://github.com/tzayadet/Pipeline-de-Logs">Repository</a></p>
     </td>
@@ -444,11 +492,13 @@ Projects focused on security assessment, intelligence, defensive engineering, co
   <tr>
     <td width="50%" valign="top">
       <p><strong>SQL Police Department</strong></p>
+      <p><img src="https://img.shields.io/badge/SQL-1D5789?style=flat-square" alt="SQL"/> <img src="https://img.shields.io/badge/Practice-525E72?style=flat-square" alt="Practice"/></p>
       <p>Personal SQL query solutions covering filtering, ordering, aggregation and result limits.</p>
       <p><a href="https://github.com/tzayadet/SQL-Police-Department">Repository</a></p>
     </td>
     <td width="50%" valign="top">
       <p><strong>Cybersecurity Master's Project</strong></p>
+      <p><img src="https://img.shields.io/badge/Research-525E72?style=flat-square" alt="Research"/> <img src="https://img.shields.io/badge/Labs-525E72?style=flat-square" alt="Labs"/></p>
       <p>Academic lab documentation and security tooling.</p>
       <p><a href="https://github.com/tzayadet/TFM-Ciberseguridad">Repository</a></p>
     </td>
