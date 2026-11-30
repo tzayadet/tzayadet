@@ -95,12 +95,7 @@
 
 ## 『 PROJECT PORTFOLIO 』
 
-<p align="center"><sub>TWO COMPLEMENTARY TRACKS · PROGRAMMING & CYBERSECURITY</sub></p>
-
-<p align="center">
-  <a href="#programming"><img src="https://img.shields.io/badge/01-PROGRAMMING-1565C0?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Programming"/></a>
-  <a href="#cybersecurity"><img src="https://img.shields.io/badge/02-CYBERSECURITY-00A86B?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Cybersecurity"/></a>
-</p>
+<p><a href="#programming">Programming</a> · <a href="#cybersecurity">Cybersecurity</a> · <a href="https://github.com/tzayadet?tab=repositories">All repositories</a></p>
 
 ---
 
@@ -115,133 +110,203 @@ Projects focused on building applications, interfaces, utilities and automation 
 ### WEB APPLICATIONS & INTERACTIVE PRODUCTS
 
 <table>
-<tr>
-<td width="50%" valign="top">
-<p align="center"><a href="https://tzayadet.github.io/visor/"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/nexus-viewer.svg" width="88%" alt="Nexus Viewer"/></a></p>
-<p align="center"><b>NEXUS VIEWER</b><br/><sub>Browser-based workspace for writing and previewing HTML, Markdown and JavaScript, with a live rendering panel and console.</sub><br/><a href="https://tzayadet.github.io/visor/">LIVE DEMO</a> · <a href="https://github.com/tzayadet/visor">SOURCE</a></p>
-</td>
-<td width="50%" valign="top">
-<p align="center"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/tactical-recruiting.svg" width="88%" alt="Tactical Recruiting"/></p>
-<p align="center"><b>TACTICAL RECRUITING | IT TALENT OPERATIONS</b><br/><sub>IT talent-management prototype with candidate and vacancy workflows, technical-stack matching, CV handling and R/S/T evaluation scoring. Public Python/SQLite source; isolated browser demo with synthetic records.</sub><br/><a href="https://github.com/tzayadet/TacticalRecruiting">SOURCE</a> · <a href="https://github.com/tzayadet/TacticalRecruiting/tree/main/rrhh-demo">DEMO FILES</a> · <sub>STATIC DEMO · PAGES CONFIGURATION REQUIRED</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<p align="center"><a href="https://tzayadet.github.io/PassGen/"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/pass-generator.svg" width="88%" alt="Pass Generator"/></a></p>
-<p align="center"><b>PASSWORD GENERATOR</b><br/><sub>Client-side password generator using the Web Crypto API. Configurable length, character pools, ambiguity exclusions, bulk generation, clipboard copy and TXT export.</sub><br/><a href="https://tzayadet.github.io/PassGen/">LIVE DEMO</a> · <a href="https://github.com/tzayadet/PassGen">SOURCE</a></p>
-</td>
-<td width="50%" valign="top">
-<p align="center"><a href="https://tzayadet.github.io/CV_Cyberplayer/"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/cv-cyberplayer.svg" width="88%" alt="CV Cyberplayer"/></a></p>
-<p align="center"><b>CV CYBERPLAYER</b><br/><sub>Interactive cybersecurity portfolio and CV with a custom terminal interface, animated elements, audio controls and an embedded operations-style monitor.</sub><br/><a href="https://tzayadet.github.io/CV_Cyberplayer/">LIVE DEMO</a> · <a href="https://github.com/tzayadet/CV_Cyberplayer">SOURCE</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<p align="center"><a href="https://tzayadet.github.io/HTML2PDF/"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/html-to-pdf.svg" width="88%" alt="HTML to PDF"/></a></p>
-<p align="center"><b>HTML, MARKDOWN &amp; FILES TO PDF</b><br/><sub>Browser-based document converter with batch HTML, Markdown, file and URL input, continuous-page layouts, watermarks, merging and selectable/searchable PDFs. Imported HTML renders in script-disabled sandboxed frames.</sub><br/><a href="https://tzayadet.github.io/HTML2PDF/">LIVE DEMO</a> · <a href="https://github.com/tzayadet/HTML2PDF">SOURCE</a></p>
-</td>
-<td width="50%" valign="top">
-<p align="center"><a href="https://tzayadet.github.io/Pet-Gen/"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/pet-gen.svg" width="88%" alt="Pet Widget Generator"/></a></p>
-<p align="center"><b>VIRTUAL PET WIDGET BUILDER</b><br/><sub>Configurable virtual companion with care mechanics, progression, achievements and exportable HTML widget.</sub><br/><a href="https://tzayadet.github.io/Pet-Gen/">LIVE DEMO</a> · <a href="https://github.com/tzayadet/Pet-Gen">SOURCE</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<p align="center"><a href="https://tzayadet.github.io/RPaaS-Affirmative-Response-Engine/"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/rpaas.svg" width="88%" alt="RPaaS"/></a></p>
-<p align="center"><b>RPaaS · AFFIRMATIVE RESPONSE ENGINE</b><br/><sub>Small browser experiment for generating procedural responses with a terminal-style typewriter effect.</sub><br/><a href="https://tzayadet.github.io/RPaaS-Affirmative-Response-Engine/">LIVE DEMO</a> · <a href="https://github.com/tzayadet/RPaaS-Affirmative-Response-Engine">SOURCE</a></p>
-</td>
-<td width="50%" valign="top">
-<p align="center"><a href="https://github.com/tzayadet/AutoClick_Navegador"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/auto-load-more.svg" width="88%" alt="Browser automation utilities"/></a></p>
-<p align="center"><b>BROWSER AUTOMATION UTILITIES</b><br/><sub>Small JavaScript utilities for automating repetitive page interactions and expanding paginated content.</sub><br/><a href="https://github.com/tzayadet/AutoClick_Navegador">SOURCE</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<p align="center"><a href="https://tzayadet.github.io/Cyber-Recruit/"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/cyber-recruit.svg" width="88%" alt="Cyber Recruit"/></a></p>
-<p align="center"><b>CYBER-RECRUIT</b><br/><sub>Recruitment workflow simulator for technical profiles and candidate assessment.</sub><br/><a href="https://tzayadet.github.io/Cyber-Recruit/">LIVE DEMO</a> · <a href="https://github.com/tzayadet/Cyber-Recruit">SOURCE</a></p>
-</td>
-<td width="50%" valign="top">
-<p align="center"><a href="https://tzayadet.github.io/Profile_Analysis/"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/profile-analysis.svg" width="88%" alt="Profile Analysis"/></a></p>
-<p align="center"><b>PROFILE ANALYSIS</b><br/><sub>Interactive questionnaire and multidimensional profile visualisation.</sub><br/><a href="https://tzayadet.github.io/Profile_Analysis/">LIVE DEMO</a> · <a href="https://github.com/tzayadet/Profile_Analysis">SOURCE</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<p align="center"><a href="https://tzayadet.github.io/DnD-Arquetipo/"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/dnd-archetype.svg" width="88%" alt="D&amp;D Archetype"/></a></p>
-<p align="center"><b>D&D ARCHETYPE</b><br/><sub>Interactive character assessment with 120 questions, 13 classes and six dimensions.</sub><br/><a href="https://tzayadet.github.io/DnD-Arquetipo/">LIVE DEMO</a> · <a href="https://github.com/tzayadet/DnD-Arquetipo">SOURCE</a></p>
-</td>
-<td width="50%" valign="top">
-<p align="center"><a href="https://tzayadet.github.io/Cipher-Veil/"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/cipher-veil.svg" width="88%" alt="Cipher Veil"/></a></p>
-<p align="center"><b>CIPHER VEIL</b><br/><sub>Interactive narrative and browser-based visual experience.</sub><br/><a href="https://tzayadet.github.io/Cipher-Veil/">LIVE DEMO</a> · <a href="https://github.com/tzayadet/Cipher-Veil">SOURCE</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<p align="center"><a href="https://tzayadet.github.io/SoldierOps/"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/soldierops.svg" width="88%" alt="SoldierOps"/></a></p>
-<p align="center"><b>SOLDIEROPS</b><br/><sub>Interactive tactical companion with a terminal-inspired interface.</sub><br/><a href="https://tzayadet.github.io/SoldierOps/">LIVE DEMO</a> · <a href="https://github.com/tzayadet/SoldierOps">SOURCE</a></p>
-</td>
-<td width="50%" valign="top">
-<p align="center"><a href="https://tzayadet.github.io/C4ISR-Gotchi/"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/c4isr-gotchi.svg" width="88%" alt="C4ISR Gotchi"/></a></p>
-<p align="center"><b>C4ISR-GOTCHI</b><br/><sub>Virtual-pet concept with tactical simulation and interactive browser mechanics.</sub><br/><a href="https://tzayadet.github.io/C4ISR-Gotchi/">LIVE DEMO</a> · <a href="https://github.com/tzayadet/C4ISR-Gotchi">SOURCE</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<p align="center"><a href="https://tzayadet.github.io/Lobito/"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/k9-lobito.svg" width="88%" alt="Lobito"/></a></p>
-<p align="center"><b>K-9 TACTICAL COMPANION · LOBITO</b><br/><sub>Interactive canine companion built with Canvas and real-time browser interaction.</sub><br/><a href="https://tzayadet.github.io/Lobito/">LIVE DEMO</a> · <a href="https://github.com/tzayadet/Lobito">SOURCE</a></p>
-</td>
-<td width="50%" valign="top">
-<p align="center"><a href="https://tzayadet.github.io/GameTracker/"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/game-tracker.svg" width="88%" alt="Game Library & Progress Tracker"/></a></p>
-<p align="center"><b>GAME LIBRARY &amp; PROGRESS TRACKER</b><br/><sub>Personal game-library prototype. React/TypeScript frontend build and Java 17/Spring Boot Maven verification pass; authentication and end-to-end integration remain in development.</sub><br/><a href="https://tzayadet.github.io/GameTracker/">STATIC PREVIEW</a> · <a href="https://github.com/tzayadet/GameTracker">SOURCE</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<p align="center"><a href="https://tzayadet.github.io/Digimon/"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/digimon.svg" width="88%" alt="Digivice"/></a></p>
-<p align="center"><b>DIGIVICE</b><br/><sub>Interactive digital-pet interface inspired by handheld virtual-pet devices.</sub><br/><a href="https://tzayadet.github.io/Digimon/">LIVE DEMO</a> · <a href="https://github.com/tzayadet/Digimon">SOURCE</a></p>
-</td>
-<td width="50%" valign="top">
-<p align="center"><a href="https://github.com/tzayadet/Cybersend-WhatsCron"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/cybersend.svg" width="88%" alt="CyberSend"/></a></p><p align="center"><b>CYBERSEND · WHATSCRON</b><br/><sub>Java/Spring Boot scheduling prototype with REST API and WebSocket updates. WhatsApp delivery is not implemented; it generates manual wa.me links.</sub><br/><a href="https://github.com/tzayadet/Cybersend-WhatsCron">SOURCE</a></p></td></tr></table>### DESKTOP APPLICATIONS & AUTOMATION
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>NEXUS VIEWER</strong></p>
+      <p>Browser-based workspace for writing and previewing HTML, Markdown and JavaScript, with a live rendering panel and console.</p>
+      <p><a href="https://tzayadet.github.io/visor/">Live demo</a> · <a href="https://github.com/tzayadet/visor">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>TACTICAL RECRUITING | IT TALENT OPERATIONS</strong></p>
+      <p>IT talent-management prototype with candidate and vacancy workflows, technical-stack matching, CV handling and R/S/T evaluation scoring. Public Python/SQLite source; isolated browser demo with synthetic records.</p>
+      <p><a href="https://github.com/tzayadet/TacticalRecruiting">Repository</a> · <a href="https://github.com/tzayadet/TacticalRecruiting/tree/main/rrhh-demo">Demo files</a> · <sub>STATIC DEMO · PAGES CONFIGURATION REQUIRED</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>PASSWORD GENERATOR</strong></p>
+      <p>Client-side password generator using the Web Crypto API. Configurable length, character pools, ambiguity exclusions, bulk generation, clipboard copy and TXT export.</p>
+      <p><a href="https://tzayadet.github.io/PassGen/">Live demo</a> · <a href="https://github.com/tzayadet/PassGen">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>CV CYBERPLAYER</strong></p>
+      <p>Interactive cybersecurity portfolio and CV with a custom terminal interface, animated elements, audio controls and an embedded operations-style monitor.</p>
+      <p><a href="https://tzayadet.github.io/CV_Cyberplayer/">Live demo</a> · <a href="https://github.com/tzayadet/CV_Cyberplayer">Repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>HTML, MARKDOWN &amp; FILES TO PDF</strong></p>
+      <p>Browser-based document converter with batch HTML, Markdown, file and URL input, continuous-page layouts, watermarks, merging and selectable/searchable PDFs. Imported HTML renders in script-disabled sandboxed frames.</p>
+      <p><a href="https://tzayadet.github.io/HTML2PDF/">Live demo</a> · <a href="https://github.com/tzayadet/HTML2PDF">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>VIRTUAL PET WIDGET BUILDER</strong></p>
+      <p>Configurable virtual companion with care mechanics, progression, achievements and exportable HTML widget.</p>
+      <p><a href="https://tzayadet.github.io/Pet-Gen/">Live demo</a> · <a href="https://github.com/tzayadet/Pet-Gen">Repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>RPaaS · AFFIRMATIVE RESPONSE ENGINE</strong></p>
+      <p>Small browser experiment for generating procedural responses with a terminal-style typewriter effect.</p>
+      <p><a href="https://tzayadet.github.io/RPaaS-Affirmative-Response-Engine/">Live demo</a> · <a href="https://github.com/tzayadet/RPaaS-Affirmative-Response-Engine">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>BROWSER AUTOMATION UTILITIES</strong></p>
+      <p>Small JavaScript utilities for automating repetitive page interactions and expanding paginated content.</p>
+      <p><a href="https://github.com/tzayadet/AutoClick_Navegador">Repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>CYBER-RECRUIT</strong></p>
+      <p>Recruitment workflow simulator for technical profiles and candidate assessment.</p>
+      <p><a href="https://tzayadet.github.io/Cyber-Recruit/">Live demo</a> · <a href="https://github.com/tzayadet/Cyber-Recruit">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>PROFILE ANALYSIS</strong></p>
+      <p>Interactive questionnaire and multidimensional profile visualisation.</p>
+      <p><a href="https://tzayadet.github.io/Profile_Analysis/">Live demo</a> · <a href="https://github.com/tzayadet/Profile_Analysis">Repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>D&amp;D ARCHETYPE</strong></p>
+      <p>Interactive character assessment with 120 questions, 13 classes and six dimensions.</p>
+      <p><a href="https://tzayadet.github.io/DnD-Arquetipo/">Live demo</a> · <a href="https://github.com/tzayadet/DnD-Arquetipo">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>CIPHER VEIL</strong></p>
+      <p>Interactive narrative and browser-based visual experience.</p>
+      <p><a href="https://tzayadet.github.io/Cipher-Veil/">Live demo</a> · <a href="https://github.com/tzayadet/Cipher-Veil">Repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>SOLDIEROPS</strong></p>
+      <p>Interactive tactical companion with a terminal-inspired interface.</p>
+      <p><a href="https://tzayadet.github.io/SoldierOps/">Live demo</a> · <a href="https://github.com/tzayadet/SoldierOps">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>C4ISR-GOTCHI</strong></p>
+      <p>Virtual-pet concept with tactical simulation and interactive browser mechanics.</p>
+      <p><a href="https://tzayadet.github.io/C4ISR-Gotchi/">Live demo</a> · <a href="https://github.com/tzayadet/C4ISR-Gotchi">Repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>K-9 TACTICAL COMPANION · LOBITO</strong></p>
+      <p>Interactive canine companion built with Canvas and real-time browser interaction.</p>
+      <p><a href="https://tzayadet.github.io/Lobito/">Live demo</a> · <a href="https://github.com/tzayadet/Lobito">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>GAME LIBRARY &amp; PROGRESS TRACKER</strong></p>
+      <p>Personal game-library prototype. React/TypeScript frontend build and Java 17/Spring Boot Maven verification pass; authentication and end-to-end integration remain in development.</p>
+      <p><a href="https://tzayadet.github.io/GameTracker/">Static preview</a> · <a href="https://github.com/tzayadet/GameTracker">Repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>DIGIVICE</strong></p>
+      <p>Interactive digital-pet interface inspired by handheld virtual-pet devices.</p>
+      <p><a href="https://tzayadet.github.io/Digimon/">Live demo</a> · <a href="https://github.com/tzayadet/Digimon">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>CYBERSEND · WHATSCRON</strong></p>
+      <p>Java/Spring Boot scheduling prototype with REST API and WebSocket updates. WhatsApp delivery is not implemented; it generates manual wa.me links.</p>
+      <p><a href="https://github.com/tzayadet/Cybersend-WhatsCron">Repository</a></p>
+    </td>
+  </tr>
+</table>
+
+### DESKTOP APPLICATIONS & AUTOMATION
 <table>
-<tr>
-<td width="50%" valign="top">
-<p align="center"><a href="https://github.com/tzayadet/matrix_downloader"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/matrix-downloader.svg" width="88%" alt="Matrix Downloader"/></a></p>
-<p align="center"><b>MATRIX DOWNLOADER</b><br/><sub>Python/Tkinter desktop application for managing audio and video downloads from individual URLs and playlists. Supports item selection, output formats, quality settings, collision-safe filenames and a portable Windows build.</sub><br/><a href="https://github.com/tzayadet/matrix_downloader/blob/main/docs/index.html">SHOWCASE SOURCE</a> · <a href="https://github.com/tzayadet/matrix_downloader">SOURCE</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
-</td>
-<td width="50%" valign="top">
-<p align="center"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/transcriptor-matrix.svg" width="88%" alt="Transcriptor Matrix"/></p>
-<p align="center"><b>TRANSCRIPTOR MATRIX</b><br/><sub>Local audio/video transcription desktop application powered by OpenAI Whisper. Runs on the user's machine without per-minute API fees; supports transcription or English translation and TXT, SRT, VTT and JSON exports.</sub><br/><sub>PRIVATE REPOSITORY</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<p align="center"><a href="https://github.com/tzayadet/AnalizadorArchivos"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/file-analyzer.svg" width="88%" alt="File Analyzer Pro"/></a></p>
-<p align="center"><b>FILE ANALYZER PRO</b><br/><sub>Python desktop utility for advanced file search and filtering, content matching, SHA-256 duplicate detection, disk-usage analysis, error reporting and CSV export.</sub><br/><a href="https://github.com/tzayadet/AnalizadorArchivos/blob/main/docs/index.html">SHOWCASE SOURCE</a> · <sub>PAGES ACTIVATION PENDING</sub> · <a href="https://github.com/tzayadet/AnalizadorArchivos">SOURCE</a></p>
-</td>
-<td width="50%" valign="top">
-<p align="center"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/integrity-checker.svg" width="88%" alt="Integrity Checker"/></p>
-<p align="center"><b>INTEGRITY CHECKER</b><br/><sub>Python desktop application for validating file and video integrity through structural container checks, full FFmpeg decoding, MD5/SHA-1/SHA-256 hashes and expected-size comparison. Exports CSV and TXT reports.</sub><br/><sub>PRIVATE REPOSITORY</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<p align="center"><a href="https://github.com/tzayadet/GameTranslator"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/game-translator.svg" width="88%" alt="Game Translator"/></a></p>
-<p align="center"><b>GAME TRANSLATOR</b><br/><sub>Python game-localization toolkit for structured dialogue files, offline translation, dry-run previews, backup/restore and preservation of existing language files.</sub><br/><a href="https://github.com/tzayadet/GameTranslator/blob/main/docs/index.html">SHOWCASE SOURCE</a> · <a href="https://github.com/tzayadet/GameTranslator">SOURCE</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
-</td>
-<td width="50%" valign="top"></td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>MATRIX DOWNLOADER</strong></p>
+      <p>Python/Tkinter desktop application for managing audio and video downloads from individual URLs and playlists. Supports item selection, output formats, quality settings, collision-safe filenames and a portable Windows build.</p>
+      <p><a href="https://github.com/tzayadet/matrix_downloader/blob/main/docs/index.html">Showcase source</a> · <a href="https://github.com/tzayadet/matrix_downloader">Repository</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>TRANSCRIPTOR MATRIX</strong></p>
+      <p>Local audio/video transcription desktop application powered by OpenAI Whisper. Runs on the user's machine without per-minute API fees; supports transcription or English translation and TXT, SRT, VTT and JSON exports.</p>
+      <p><sub>PRIVATE REPOSITORY</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>FILE ANALYZER PRO</strong></p>
+      <p>Python desktop utility for advanced file search and filtering, content matching, SHA-256 duplicate detection, disk-usage analysis, error reporting and CSV export.</p>
+      <p><a href="https://github.com/tzayadet/AnalizadorArchivos/blob/main/docs/index.html">Showcase source</a> · <sub>PAGES ACTIVATION PENDING</sub> · <a href="https://github.com/tzayadet/AnalizadorArchivos">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>INTEGRITY CHECKER</strong></p>
+      <p>Python desktop application for validating file and video integrity through structural container checks, full FFmpeg decoding, MD5/SHA-1/SHA-256 hashes and expected-size comparison. Exports CSV and TXT reports.</p>
+      <p><sub>PRIVATE REPOSITORY</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <p><strong>GAME TRANSLATOR</strong></p>
+      <p>Python game-localization toolkit for structured dialogue files, offline translation, dry-run previews, backup/restore and preservation of existing language files.</p>
+      <p><a href="https://github.com/tzayadet/GameTranslator/blob/main/docs/index.html">Showcase source</a> · <a href="https://github.com/tzayadet/GameTranslator">Repository</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
+    </td>
+  </tr>
 </table>
 
 ### PROGRAMMING LEARNING & PRACTICE
 
-- [Development project index](https://github.com/tzayadet/Desarrollo) · Directory of standalone programming projects and their demos; historical copies are archival only.
-- [Python Projects](https://github.com/tzayadet/Python) · Python utilities, desktop applications and automation. [Showcase source](https://github.com/tzayadet/Python/tree/main/docs) · <sub>PAGES ACTIVATION PENDING</sub> · Includes the [document comparator](https://github.com/tzayadet/Python/blob/main/comparador_documentos.py) and [Python-to-EXE GUI](https://github.com/tzayadet/Python/blob/main/python_to_exe_gui.py).
-- [Java Projects](https://github.com/tzayadet/Java) · Java programming, object-oriented programming and [DAM coursework](https://github.com/tzayadet/Java/tree/main/DAM). [Showcase source](https://github.com/tzayadet/Java/tree/main/docs) · <sub>PAGES ACTIVATION PENDING</sub>.
-- [SQL Practice](https://github.com/tzayadet/SQL-Basics) · SQL fundamentals and query practice. [Showcase source](https://github.com/tzayadet/SQL-Basics/blob/main/docs/index.html) · <sub>PAGES ACTIVATION PENDING</sub> · [Police Department exercises](https://github.com/tzayadet/SQL-Police-Department) · [Lost at SQL solutions](https://github.com/tzayadet/SQL-Lost-at-SQL).
-- [Codewars](https://github.com/tzayadet/Codewars) · Programming kata solutions. [Showcase source](https://github.com/tzayadet/Codewars/tree/main/docs) · <sub>PAGES ACTIVATION PENDING</sub>.
-- [Bash / Linux](https://github.com/tzayadet/Bash-Linux) · Shell scripting and Linux practice. [Showcase source](https://github.com/tzayadet/Bash-Linux/blob/main/docs/index.html) · <sub>PAGES ACTIVATION PENDING</sub>.
-- [Python to EXE Converter](https://github.com/tzayadet/Shell-Batch) · Windows Batch utility for packaging Python scripts with PyInstaller. [Showcase source](https://github.com/tzayadet/Shell-Batch/blob/main/docs/index.html).
-- [Web Audio & Interactive Experiments](https://github.com/tzayadet/JavaScript) · Browser-based audio synthesis, interfaces and JavaScript experiments.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Development project index</strong></p>
+      <p>Directory of standalone programming projects and their demos; historical copies are archival only.</p>
+      <p><a href="https://github.com/tzayadet/Desarrollo">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>Python Projects</strong></p>
+      <p>Python utilities, desktop applications and automation.</p>
+      <p><a href="https://github.com/tzayadet/Python">Repository</a> · <a href="https://github.com/tzayadet/Python/tree/main/docs">Showcase source</a> · <sub>PAGES ACTIVATION PENDING</sub> · Includes the <a href="https://github.com/tzayadet/Python/blob/main/comparador_documentos.py">document comparator</a> and <a href="https://github.com/tzayadet/Python/blob/main/python_to_exe_gui.py">Python-to-EXE GUI</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Java Projects</strong></p>
+      <p>Java programming, object-oriented programming and <a href="https://github.com/tzayadet/Java/tree/main/DAM">DAM coursework</a>.</p>
+      <p><a href="https://github.com/tzayadet/Java">Repository</a> · <a href="https://github.com/tzayadet/Java/tree/main/docs">Showcase source</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>SQL Practice</strong></p>
+      <p>SQL fundamentals and query practice.</p>
+      <p><a href="https://github.com/tzayadet/SQL-Basics">Repository</a> · <a href="https://github.com/tzayadet/SQL-Basics/blob/main/docs/index.html">Showcase source</a> · <sub>PAGES ACTIVATION PENDING</sub> · <a href="https://github.com/tzayadet/SQL-Police-Department">Police Department exercises</a> · <a href="https://github.com/tzayadet/SQL-Lost-at-SQL">Lost at SQL solutions</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Codewars</strong></p>
+      <p>Programming kata solutions.</p>
+      <p><a href="https://github.com/tzayadet/Codewars">Repository</a> · <a href="https://github.com/tzayadet/Codewars/tree/main/docs">Showcase source</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>Bash / Linux</strong></p>
+      <p>Shell scripting and Linux practice.</p>
+      <p><a href="https://github.com/tzayadet/Bash-Linux">Repository</a> · <a href="https://github.com/tzayadet/Bash-Linux/blob/main/docs/index.html">Showcase source</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>Python to EXE Converter</strong></p>
+      <p>Windows Batch utility for packaging Python scripts with PyInstaller.</p>
+      <p><a href="https://github.com/tzayadet/Shell-Batch">Repository</a> · <a href="https://github.com/tzayadet/Shell-Batch/blob/main/docs/index.html">Showcase source</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>Web Audio &amp; Interactive Experiments</strong></p>
+      <p>Browser-based audio synthesis, interfaces and JavaScript experiments.</p>
+      <p><a href="https://github.com/tzayadet/JavaScript">Repository</a></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -256,96 +321,139 @@ Projects focused on security assessment, intelligence, defensive engineering, co
 ### LOCAL AI & LLM ENGINEERING
 
 <table>
-<tr>
-<td width="50%" valign="top">
-<p align="center"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/atenea-local-llm.svg" width="88%" alt="Atenea local LLM workbench"/></p>
-<p align="center"><b>ATENEA · LOCAL LLM WORKBENCH</b><br/><sub>Local LLM configuration and experimentation with Ollama, Docker, Qwen and WhiteRabbitNeo, alongside a custom AI assistant prototype developed from scratch for technical workflows, cybersecurity research and automation.</sub><br/><sub>ACTIVE DEVELOPMENT · PRIVATE PROJECT</sub></p>
-</td>
-<td width="50%" valign="top"></td>
-</tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <p><strong>ATENEA · LOCAL LLM WORKBENCH</strong></p>
+      <p>Local LLM configuration and experimentation with Ollama, Docker, Qwen and WhiteRabbitNeo, alongside a custom AI assistant prototype developed from scratch for technical workflows, cybersecurity research and automation.</p>
+      <p><sub>ACTIVE DEVELOPMENT · PRIVATE PROJECT</sub></p>
+    </td>
+  </tr>
 </table>
 
 ### SECURITY OPERATIONS, GRC & COMPLIANCE
 
 <table>
-<tr>
-<td width="50%" valign="top">
-<p align="center"><a href="https://github.com/tzayadet/HoneyRecruitingCyber"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/honey-recruiting.svg" width="88%" alt="HoneyRecruiting Cyber Assessment Lab"/></a></p>
-<p align="center"><b>HONEYRECRUITING CYBER ASSESSMENT LAB</b><br/><sub>Cybersecurity recruitment honeypot built with Flask. A static overview is published; the Flask backend runs separately. Conversational bots assess security knowledge through keyword analysis, skill-level scoring and interaction analytics.</sub><br/><a href="https://tzayadet.github.io/HoneyRecruitingCyber/">PROJECT OVERVIEW</a> · <a href="https://github.com/tzayadet/HoneyRecruitingCyber">SOURCE · FLASK APPLICATION</a></p>
-</td>
-<td width="50%" valign="top">
-<p align="center"><a href="https://tzayadet.github.io/CyberOps-Monitor/"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/cyberops-monitor.svg" width="88%" alt="SOC Event Simulation Dashboard"/></a></p>
-<p align="center"><b>SOC EVENT SIMULATION DASHBOARD</b><br/><sub>SOC-style dashboard simulator with synthetic events and a separately runnable Java/Spring SSE backend. It does not process real telemetry or produce live detections.</sub><br/><a href="https://tzayadet.github.io/CyberOps-Monitor/">LIVE DEMO</a> · <a href="https://github.com/tzayadet/CyberOps-Monitor">SOURCE</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<p align="center"><a href="https://tzayadet.github.io/ENS_Blackout/"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/ens-blackout.svg" width="88%" alt="ENS Blackout"/></a></p>
-<p align="center"><b>ENS BLACKOUT</b><br/><sub>Interactive ENS training simulator with illustrative controls, synthetic evidence and simplified risk scenarios. Not a compliance assessment tool.</sub><br/><a href="https://tzayadet.github.io/ENS_Blackout/">LIVE DEMO</a> · <a href="https://github.com/tzayadet/ENS_Blackout">SOURCE</a></p>
-</td>
-<td width="50%" valign="top">
-<p align="center"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/riskalyst-pro.svg" width="88%" alt="RiskAlyst Professional"/></p>
-<p align="center"><b>RISKALYST PROFESSIONAL</b><br/><sub>Private Streamlit risk-analysis prototype with asset and dependency modelling, impact scoring, safeguards and reporting. ENS score bands are provisional application heuristics, not official thresholds.</sub><br/><sub>PRIVATE REPOSITORY · DEMO NOT PUBLIC</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<p align="center"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/ens-terminal.svg" width="88%" alt="ENS Implementation Terminal"/></p>
-<p align="center"><b>ENS IMPLEMENTATION TERMINAL</b><br/><sub>Practical ENS implementation workflow covering scope, categorisation, risk analysis, measures, Statement of Applicability and compliance follow-up. Local browser storage with backup/export support.</sub><br/><sub>PRIVATE REPOSITORY · DEMO NOT PUBLIC</sub></p>
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>HONEYRECRUITING CYBER ASSESSMENT LAB</strong></p>
+      <p>Cybersecurity recruitment honeypot built with Flask. A static overview is published; the Flask backend runs separately. Conversational bots assess security knowledge through keyword analysis, skill-level scoring and interaction analytics.</p>
+      <p><a href="https://tzayadet.github.io/HoneyRecruitingCyber/">PROJECT OVERVIEW</a> · <a href="https://github.com/tzayadet/HoneyRecruitingCyber">SOURCE · FLASK APPLICATION</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>SOC EVENT SIMULATION DASHBOARD</strong></p>
+      <p>SOC-style dashboard simulator with synthetic events and a separately runnable Java/Spring SSE backend. It does not process real telemetry or produce live detections.</p>
+      <p><a href="https://tzayadet.github.io/CyberOps-Monitor/">Live demo</a> · <a href="https://github.com/tzayadet/CyberOps-Monitor">Repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>ENS BLACKOUT</strong></p>
+      <p>Interactive ENS training simulator with illustrative controls, synthetic evidence and simplified risk scenarios. Not a compliance assessment tool.</p>
+      <p><a href="https://tzayadet.github.io/ENS_Blackout/">Live demo</a> · <a href="https://github.com/tzayadet/ENS_Blackout">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>RISKALYST PROFESSIONAL</strong></p>
+      <p>Private Streamlit risk-analysis prototype with asset and dependency modelling, impact scoring, safeguards and reporting. ENS score bands are provisional application heuristics, not official thresholds.</p>
+      <p><sub>PRIVATE REPOSITORY · DEMO NOT PUBLIC</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <p><strong>ENS IMPLEMENTATION TERMINAL</strong></p>
+      <p>Practical ENS implementation workflow covering scope, categorisation, risk analysis, measures, Statement of Applicability and compliance follow-up. Local browser storage with backup/export support.</p>
+      <p><sub>PRIVATE REPOSITORY · DEMO NOT PUBLIC</sub></p>
+    </td>
+  </tr>
 </table>
 
 ### OSINT, FORENSICS & SECURITY ENGINEERING
 
 <table>
-<tr>
-<td width="50%" valign="top">
-<p align="center"><a href="https://github.com/tzayadet/OSINT-Asset-Extractor"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/osint-asset.svg" width="88%" alt="OSINT Asset Collection Workbench"/></a></p>
-<p align="center"><b>OSINT ASSET COLLECTION WORKBENCH</b><br/><sub>Python utility for collecting publicly accessible website assets with file-type filtering and controlled downloads. The browser experiment uses direct CORS-enabled requests and a locally hosted ZIP library; it does not use third-party CORS proxies.</sub><br/><a href="https://tzayadet.github.io/OSINT-Asset-Extractor/">WEB DEMO</a> · <a href="https://github.com/tzayadet/OSINT-Asset-Extractor">SOURCE</a></p>
-</td>
-<td width="50%" valign="top">
-<p align="center"><a href="https://github.com/tzayadet/OSINT-Correlator"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/osint-correlator.svg" width="88%" alt="DNS Intelligence &amp; Enrichment"/></a></p>
-<p align="center"><b>DNS INTELLIGENCE &amp; ENRICHMENT</b><br/><sub>Dual-stack IPv4/IPv6 DNS and reverse-DNS enrichment with IDNA normalization. CLI and Docker.</sub><br/><a href="https://github.com/tzayadet/OSINT-Correlator/blob/main/docs/index.html">SHOWCASE SOURCE</a> · <a href="https://github.com/tzayadet/OSINT-Correlator">SOURCE</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<p align="center"><a href="https://github.com/tzayadet/Escaner-IaC"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/iac-scanner.svg" width="88%" alt="IaC Secret Scanner"/></a></p>
-<p align="center"><b>IaC SECRET SCANNER</b><br/><sub>Heuristic detection of exposed credentials and private keys in infrastructure and configuration files. Symlinks are excluded.</sub><br/><a href="https://github.com/tzayadet/Escaner-IaC/blob/main/docs/index.html">SHOWCASE SOURCE</a> · <a href="https://github.com/tzayadet/Escaner-IaC">SOURCE</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
-</td>
-<td width="50%" valign="top">
-<p align="center"><a href="https://github.com/tzayadet/Toolkit-Forense"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/forensic-toolkit.svg" width="88%" alt="Forensic File Integrity"/></a></p>
-<p align="center"><b>FORENSIC FILE INTEGRITY</b><br/><sub>SHA-256 file inventory and UTC metadata for verified evidence copies. Symlink-safe; not an acquisition or chain-of-custody platform.</sub><br/><a href="https://github.com/tzayadet/Toolkit-Forense/blob/main/docs/index.html">SHOWCASE SOURCE</a> · <a href="https://github.com/tzayadet/Toolkit-Forense">SOURCE</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<p align="center"><a href="https://tzayadet.github.io/Honeypot-SSH/"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/ssh-honeypot.svg" width="88%" alt="SSH Deception Lab"/></a></p>
-<p align="center"><b>SSH DECEPTION LAB</b><br/><sub>Python/Paramiko SSH honeypot for controlled lab environments, with authentication-event logging and safe handling of interactive and exec requests.</sub><br/><a href="https://tzayadet.github.io/Honeypot-SSH/">PROJECT DEMO</a> · <a href="https://github.com/tzayadet/Honeypot-SSH">SOURCE</a></p>
-</td>
-<td width="50%" valign="top">
-<p align="center"><a href="https://github.com/tzayadet/C2-Light"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/c2-lite.svg" width="88%" alt="C2 Lite"/></a></p>
-<p align="center"><b>C2-LITE LAB</b><br/><sub>Loopback-only client/server simulation with authenticated polling and a fixed status task. No shell execution or remote command capability.</sub><br/><a href="https://github.com/tzayadet/C2-Light/blob/main/docs/index.html">SHOWCASE SOURCE</a> · <a href="https://github.com/tzayadet/C2-Light">SOURCE</a> · <sub>PAGES WORKFLOW · DEPLOYMENT NOT YET VERIFIED</sub></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<p align="center"><a href="https://github.com/tzayadet/Pipeline-de-Logs"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/pipeline-logs.svg" width="88%" alt="JSONL Detection Engine"/></a></p>
-<p align="center"><b>JSONL DETECTION ENGINE</b><br/><sub>Lightweight YAML/regex detection over JSON Lines events. Educational prototype, not a SIEM or full Sigma implementation.</sub><br/><a href="https://github.com/tzayadet/Pipeline-de-Logs">SOURCE</a> · <a href="https://github.com/tzayadet/Pipeline-de-Logs/blob/main/docs/index.html">SHOWCASE SOURCE</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
-</td>
-<td width="50%" valign="top"></td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>OSINT ASSET COLLECTION WORKBENCH</strong></p>
+      <p>Python utility for collecting publicly accessible website assets with file-type filtering and controlled downloads. The browser experiment uses direct CORS-enabled requests and a locally hosted ZIP library; it does not use third-party CORS proxies.</p>
+      <p><a href="https://tzayadet.github.io/OSINT-Asset-Extractor/">Web demo</a> · <a href="https://github.com/tzayadet/OSINT-Asset-Extractor">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>DNS INTELLIGENCE &amp; ENRICHMENT</strong></p>
+      <p>Dual-stack IPv4/IPv6 DNS and reverse-DNS enrichment with IDNA normalization. CLI and Docker.</p>
+      <p><a href="https://github.com/tzayadet/OSINT-Correlator/blob/main/docs/index.html">Showcase source</a> · <a href="https://github.com/tzayadet/OSINT-Correlator">Repository</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>IaC SECRET SCANNER</strong></p>
+      <p>Heuristic detection of exposed credentials and private keys in infrastructure and configuration files. Symlinks are excluded.</p>
+      <p><a href="https://github.com/tzayadet/Escaner-IaC/blob/main/docs/index.html">Showcase source</a> · <a href="https://github.com/tzayadet/Escaner-IaC">Repository</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>FORENSIC FILE INTEGRITY</strong></p>
+      <p>SHA-256 file inventory and UTC metadata for verified evidence copies. Symlink-safe; not an acquisition or chain-of-custody platform.</p>
+      <p><a href="https://github.com/tzayadet/Toolkit-Forense/blob/main/docs/index.html">Showcase source</a> · <a href="https://github.com/tzayadet/Toolkit-Forense">Repository</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>SSH DECEPTION LAB</strong></p>
+      <p>Python/Paramiko SSH honeypot for controlled lab environments, with authentication-event logging and safe handling of interactive and exec requests.</p>
+      <p><a href="https://tzayadet.github.io/Honeypot-SSH/">Project demo</a> · <a href="https://github.com/tzayadet/Honeypot-SSH">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>C2-LITE LAB</strong></p>
+      <p>Loopback-only client/server simulation with authenticated polling and a fixed status task. No shell execution or remote command capability.</p>
+      <p><a href="https://github.com/tzayadet/C2-Light/blob/main/docs/index.html">Showcase source</a> · <a href="https://github.com/tzayadet/C2-Light">Repository</a> · <sub>PAGES WORKFLOW · DEPLOYMENT NOT YET VERIFIED</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <p><strong>JSONL DETECTION ENGINE</strong></p>
+      <p>Lightweight YAML/regex detection over JSON Lines events. Educational prototype, not a SIEM or full Sigma implementation.</p>
+      <p><a href="https://github.com/tzayadet/Pipeline-de-Logs">Repository</a> · <a href="https://github.com/tzayadet/Pipeline-de-Logs/blob/main/docs/index.html">Showcase source</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
+    </td>
+  </tr>
 </table>
 
 ### TRAINING, CTF & ACADEMIC WORK
 
-- [CTF Write-ups & Labs](https://github.com/tzayadet/CTF) · Practical notes and challenge write-ups. [Showcase source](https://github.com/tzayadet/CTF/blob/main/docs/index.html) · <sub>PAGES ACTIVATION PENDING</sub>.
-- [Glass Sentinel · Threat-Hunting Lab](https://github.com/tzayadet/Threat-Hunting-_GLASS-SENTINEL) · Python detection exercise correlating failed logins with unapproved data exports; includes synthetic data and automated tests. [SHOWCASE SOURCE](https://github.com/tzayadet/Threat-Hunting-_GLASS-SENTINEL/blob/main/docs/index.html) · <sub>PAGES ACTIVATION PENDING</sub>.
-- [IaC Secret Scanner](https://github.com/tzayadet/Escaner-IaC) · Heuristic scanner for exposed credentials and private keys in infrastructure and configuration files. [SHOWCASE SOURCE](https://github.com/tzayadet/Escaner-IaC/blob/main/docs/index.html).
-- [JSONL Detection Engine](https://github.com/tzayadet/Pipeline-de-Logs) · YAML/regex rules applied to JSONL events; a compact detection-engineering prototype.
-- [SQL Police Department](https://github.com/tzayadet/SQL-Police-Department) · Personal SQL query solutions covering filtering, ordering, aggregation and result limits.
-- [Cybersecurity Master's Project](https://github.com/tzayadet/TFM-Ciberseguridad) · Academic lab documentation and security tooling.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>CTF Write-ups &amp; Labs</strong></p>
+      <p>Practical notes and challenge write-ups.</p>
+      <p><a href="https://github.com/tzayadet/CTF">Repository</a> · <a href="https://github.com/tzayadet/CTF/blob/main/docs/index.html">Showcase source</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>Glass Sentinel · Threat-Hunting Lab</strong></p>
+      <p>Python detection exercise correlating failed logins with unapproved data exports; includes synthetic data and automated tests.</p>
+      <p><a href="https://github.com/tzayadet/Threat-Hunting-_GLASS-SENTINEL">Repository</a> · <a href="https://github.com/tzayadet/Threat-Hunting-_GLASS-SENTINEL/blob/main/docs/index.html">Showcase source</a> · <sub>PAGES ACTIVATION PENDING</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>IaC Secret Scanner</strong></p>
+      <p>Heuristic scanner for exposed credentials and private keys in infrastructure and configuration files.</p>
+      <p><a href="https://github.com/tzayadet/Escaner-IaC">Repository</a> · <a href="https://github.com/tzayadet/Escaner-IaC/blob/main/docs/index.html">Showcase source</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>JSONL Detection Engine</strong></p>
+      <p>YAML/regex rules applied to JSONL events; a compact detection-engineering prototype.</p>
+      <p><a href="https://github.com/tzayadet/Pipeline-de-Logs">Repository</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>SQL Police Department</strong></p>
+      <p>Personal SQL query solutions covering filtering, ordering, aggregation and result limits.</p>
+      <p><a href="https://github.com/tzayadet/SQL-Police-Department">Repository</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>Cybersecurity Master's Project</strong></p>
+      <p>Academic lab documentation and security tooling.</p>
+      <p><a href="https://github.com/tzayadet/TFM-Ciberseguridad">Repository</a></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
