@@ -253,6 +253,22 @@ Projects focused on building applications, interfaces, utilities and automation 
 
 Projects focused on security assessment, intelligence, defensive engineering, compliance and controlled security research.
 
+### LOCAL AI & LLM ENGINEERING
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<p align="center"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/covers/atenea-local-llm.svg" width="88%" alt="Atenea local LLM workbench"/></p>
+<p align="center"><b>ATENEA · LOCAL LLM WORKBENCH &amp; PERSONAL AI PROTOTYPE</b><br/><sub>Personal R&amp;D project for configuring, evaluating and adapting locally hosted language models, alongside the development of a custom AI application from scratch. The local environment uses Windows 11, Docker Desktop, Ollama and Open WebUI, with experiments across Qwen 3.8 27B variants (Uncensored and Heretic v3) and WhiteRabbitNeo 7B.</sub></p>
+<p align="center"><sub>MODEL ENGINEERING · LOCAL INFERENCE · AGENT ORCHESTRATION · MEMORY &amp; KNOWLEDGE WORKFLOWS</sub></p>
+<p><sub>The custom prototype brings together persistent conversations (SQLite), search, memory, document and attachment handling, task management, agent workflows, web research and verification, plus controlled terminal and Docker-based execution. SillyTavern is being integrated as an optional roleplay layer within the same local environment.</sub></p>
+<p><sub>LoRA/QLoRA adaptation and training workflows are part of the ongoing research; they are not presented as a completed production training pipeline. The project is under active development and is intended as a personal technical workbench for cybersecurity analysis, security research, automation, documentation and other technical workflows.</sub></p>
+<p align="center"><sub>ACTIVE DEVELOPMENT · PRIVATE PROJECT · EXPERIMENTAL PROTOTYPE</sub></p>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
+</table>
+
 ### SECURITY OPERATIONS, GRC & COMPLIANCE
 
 <table>
