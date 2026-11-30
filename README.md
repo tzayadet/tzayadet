@@ -26,7 +26,9 @@
   <img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/visual/divider.svg" width="100%" alt="Animated green divider"/>
 </p>
 
-## Perfil
+<a id="perfil"></a>
+
+## ![PERFIL](assets/visual/sections/perfil.svg)
 
 <table>
   <tr>
@@ -52,7 +54,10 @@
 
 ---
 
-## 『 AREAS OF INTEREST 』
+<a id="interests"></a>
+<a id="-areas-of-interest-"></a>
+
+## ![INTERESTS](assets/visual/sections/interests.svg)
 
 <table>
   <tr>
@@ -93,7 +98,10 @@
 
 ---
 
-## 『 PROJECT PORTFOLIO 』
+<a id="project-portfolio"></a>
+<a id="-project-portfolio-"></a>
+
+## ![PROJECT PORTFOLIO](assets/visual/sections/project-portfolio.svg)
 
 <p><a href="#programming">Programming</a> · <a href="#cybersecurity">Cybersecurity</a> · <a href="https://github.com/tzayadet?tab=repositories">All repositories</a></p>
 
@@ -101,13 +109,18 @@
 
 <a id="programming"></a>
 
-## 『 01 · PROGRAMMING 』
+<a id="-01--programming-"></a>
+
+## ![PROGRAMMING](assets/visual/sections/programming.svg)
 
 <p align="center"><sub>WEB APPLICATIONS · DESKTOP APPLICATIONS · PYTHON · JAVA · JAVASCRIPT · AUTOMATION</sub></p>
 
 Projects focused on building applications, interfaces, utilities and automation workflows. Security-related products are classified by their primary purpose in the Cybersecurity section.
 
-### WEB APPLICATIONS & INTERACTIVE PRODUCTS
+<a id="web-applications"></a>
+<a id="web-applications--interactive-products"></a>
+
+### ![WEB APPLICATIONS & INTERACTIVE PRODUCTS](assets/visual/sections/web-applications.svg)
 
 <table>
   <tr>
@@ -238,7 +251,10 @@ Projects focused on building applications, interfaces, utilities and automation 
   </tr>
 </table>
 
-### DESKTOP APPLICATIONS & AUTOMATION
+<a id="desktop-automation"></a>
+<a id="desktop-applications--automation"></a>
+
+### ![DESKTOP APPLICATIONS & AUTOMATION](assets/visual/sections/desktop-automation.svg)
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -278,7 +294,10 @@ Projects focused on building applications, interfaces, utilities and automation 
   </tr>
 </table>
 
-### PROGRAMMING LEARNING & PRACTICE
+<a id="programming-practice"></a>
+<a id="programming-learning--practice"></a>
+
+### ![PROGRAMMING LEARNING & PRACTICE](assets/visual/sections/programming-practice.svg)
 
 <table>
   <tr>
@@ -343,13 +362,18 @@ Projects focused on building applications, interfaces, utilities and automation 
 
 <a id="cybersecurity"></a>
 
-## 『 02 · CYBERSECURITY 』
+<a id="-02--cybersecurity-"></a>
+
+## ![CYBERSECURITY](assets/visual/sections/cybersecurity.svg)
 
 <p align="center"><sub>OFFENSIVE SECURITY · OSINT · SECURITY ENGINEERING · GRC · THREAT INTELLIGENCE</sub></p>
 
 Projects focused on security assessment, intelligence, defensive engineering, compliance and controlled security research.
 
-### LOCAL AI & LLM ENGINEERING
+<a id="local-ai"></a>
+<a id="local-ai--llm-engineering"></a>
+
+### ![LOCAL AI & LLM ENGINEERING](assets/visual/sections/local-ai.svg)
 
 <table>
   <tr>
@@ -362,7 +386,10 @@ Projects focused on security assessment, intelligence, defensive engineering, co
   </tr>
 </table>
 
-### SECURITY OPERATIONS, GRC & COMPLIANCE
+<a id="security-operations"></a>
+<a id="security-operations-grc--compliance"></a>
+
+### ![SECURITY OPERATIONS, GRC & COMPLIANCE](assets/visual/sections/security-operations.svg)
 
 <table>
   <tr>
@@ -403,7 +430,10 @@ Projects focused on security assessment, intelligence, defensive engineering, co
   </tr>
 </table>
 
-### OSINT, FORENSICS & SECURITY ENGINEERING
+<a id="osint-forensics"></a>
+<a id="osint-forensics--security-engineering"></a>
+
+### ![OSINT, FORENSICS & SECURITY ENGINEERING](assets/visual/sections/osint-forensics.svg)
 
 <table>
   <tr>
@@ -458,7 +488,10 @@ Projects focused on security assessment, intelligence, defensive engineering, co
   </tr>
 </table>
 
-### TRAINING, CTF & ACADEMIC WORK
+<a id="training"></a>
+<a id="training-ctf--academic-work"></a>
+
+### ![TRAINING, CTF & ACADEMIC WORK](assets/visual/sections/training.svg)
 
 <table>
   <tr>
@@ -509,7 +542,10 @@ Projects focused on security assessment, intelligence, defensive engineering, co
 
 <p align="center"><sub>HYBRID PROJECTS: Honey Recruiting Cyber combines programming with cybersecurity recruitment research; CyberOps Monitor combines application programming with security-monitoring concepts.</sub></p>
 
-## 『 TECHNICAL STACK 』
+<a id="technical-stack"></a>
+<a id="-technical-stack-"></a>
+
+## ![TECHNICAL STACK](assets/visual/sections/technical-stack.svg)
 
 <p align="center"><sub>SEPARATE SPECIALISMS · SHARED ENGINEERING FOUNDATION</sub></p>
 
@@ -582,7 +618,10 @@ Projects focused on security assessment, intelligence, defensive engineering, co
 
 ---
 
-## 『 CTF · LABS · PRACTICE 』
+<a id="ctf-labs-practice"></a>
+<a id="-ctf--labs--practice-"></a>
+
+## ![CTF · LABS · PRACTICE](assets/visual/sections/ctf-labs-practice.svg)
 
 <table>
   <tr>
@@ -617,7 +656,10 @@ Projects focused on security assessment, intelligence, defensive engineering, co
 
 ---
 
-## 『 GITHUB ACTIVITY 』
+<a id="github-activity"></a>
+<a id="-github-activity-"></a>
+
+## ![GITHUB ACTIVITY](assets/visual/sections/github-activity.svg)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/activity/repository-stats.svg" width="100%" alt="GitHub repository overview"/>
@@ -641,7 +683,10 @@ Projects focused on security assessment, intelligence, defensive engineering, co
 </p>
 ---
 
-## 『 MY WAY 』
+<a id="my-way"></a>
+<a id="-my-way-"></a>
+
+## ![MY WAY](assets/visual/sections/my-way.svg)
 
 <p align="center">
   <a href="https://youtu.be/JYS_pOhiHEA?si=0qsuTaiakxEuORXi"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=18&pause=1200&color=00FF41&center=true&width=700&lines=SHOW+ME+THE+FIRE+AND+I+WILL+EMBRACE+IT+WITHOUT+CONDITIONS_" alt="My Way motto"/></a>

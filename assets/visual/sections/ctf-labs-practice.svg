@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="94" viewBox="0 0 960 94" role="img" aria-labelledby="title">
+  <title id="title">CTF · LABS · PRACTICE</title>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#101A16"/><stop offset=".47" stop-color="#090F0E"/><stop offset="1" stop-color="#07100D"/>
+    </linearGradient>
+    <linearGradient id="tint" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#C4A6FF" stop-opacity="0"/><stop offset="1" stop-color="#C4A6FF" stop-opacity=".14"/>
+    </linearGradient>
+    <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse">
+      <path d="M15 0H0V15" fill="none" stroke="#C4A6FF" stroke-opacity=".16"/>
+    </pattern>
+    <clipPath id="frame"><path d="M14 1H940l19 19v60l-13 13H14L1 80V14Z"/></clipPath>
+  </defs>
+  <path d="M14 1H940l19 19v60l-13 13H14L1 80V14Z" fill="url(#panel)" stroke="#C4A6FF" stroke-opacity=".63"/>
+  <g clip-path="url(#frame)">
+    <path d="M665 1H940l19 19v60l-13 13H595Z" fill="url(#tint)"/>
+    <path d="M665 1H940l19 19v60l-13 13H595Z" fill="url(#grid)" opacity=".52"/>
+    <path d="M744 79h38l9-9h61l11 11h65M789 14h39l8 8h26l9-9h45M902 47h40" fill="none" stroke="#C4A6FF" stroke-opacity=".46"/>
+    <path d="M1 14v66M14 1h78m810 92H946l13-13" fill="none" stroke="#C4A6FF" stroke-width="3"/>
+    <path d="M91 32v30" stroke="#C4A6FF" stroke-opacity=".44"/>
+    <g fill="#C4A6FF"><circle cx="791" cy="70" r="2"/><circle cx="871" cy="13" r="2"/><circle cx="902" cy="47" r="2"/><path d="M924 42h3v10h-3zm6 0h3v10h-3zm6 0h3v10h-3z" opacity=".68"/></g>
+  </g>
+  <g transform="translate(47 47)" fill="none" stroke="#C4A6FF">
+    <path d="M-37 -24h67l7 7v41h-67l-7-7z" opacity=".52"/>
+    <path d="M-37 -17v-7h9m56 48h9v-7" stroke-width="2"/>
+  </g>
+  <g transform="translate(28 28) scale(1.1875)" fill="none" stroke="#C4A6FF" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 28V4m0 2h17l-3 6 3 6H7M3 28h9"/>
+  </g>
+  <text x="112" y="61" fill="#EAF5EC" font-family="Consolas, Liberation Mono, DejaVu Sans Mono, monospace" font-size="40" font-weight="700" letter-spacing="2.8">CTF · LABS · PRACTICE</text>
+</svg>
