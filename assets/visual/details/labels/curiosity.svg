@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="31" viewBox="0 0 170 31" role="img" aria-label="CURIOSITY">
+  <defs><linearGradient id="panel"><stop stop-color="#2C1D21"/><stop offset=".62" stop-color="#0B1216"/><stop offset="1" stop-color="#2C1D21"/></linearGradient></defs>
+  <path d="M8 .5H159L169.5 11V23L162 30.5H8L.5 23V8Z" fill="url(#panel)" stroke="#F1AE9F" stroke-opacity=".5"/>
+  <path d="M.8 8V23M8 1.4h22" fill="none" stroke="#F1AE9F" stroke-width="1.7"/>
+  <path d="M25 7.5v16" stroke="#F1AE9F" stroke-opacity=".3"/>
+  <path d="M15 11.5l4 4-4 4-4-4z M147 15.5h2m4 0h2m4 0h2" fill="none" stroke="#F1AE9F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text fill="#E8F1F1" font-family="Consolas, Liberation Mono, DejaVu Sans Mono, monospace" font-size="13" font-weight="700" letter-spacing=".15">
+    <tspan x="32" y="20">CURIOSITY</tspan>
+  </text>
+</svg>

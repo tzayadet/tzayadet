@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="99" height="23" viewBox="0 0 99 23" role="img" aria-label="Simulation">
+  <path d="M4 .5H94L98.5 5V18l-4.5 4.5H4L.5 19V4Z" fill="#2C1D21" stroke="#F1AE9F" stroke-opacity=".45"/>
+  <path d="M7 11.5l2-2 2 2-2 2z" fill="#F1AE9F"/>
+  <text x="16" y="15.5" fill="#F1AE9F" font-family="Consolas, Liberation Mono, DejaVu Sans Mono, monospace" font-size="12" font-weight="700">Simulation</text>
+</svg>

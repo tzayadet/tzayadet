@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="23" viewBox="0 0 48 23" role="img" aria-label="SQL">
+  <path d="M4 .5H43L47.5 5V18l-4.5 4.5H4L.5 19V4Z" fill="#10232B" stroke="#7FDCF3" stroke-opacity=".45"/>
+  <path d="M7 11.5l2-2 2 2-2 2z" fill="#7FDCF3"/>
+  <text x="16" y="15.5" fill="#7FDCF3" font-family="Consolas, Liberation Mono, DejaVu Sans Mono, monospace" font-size="12" font-weight="700">SQL</text>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="23" viewBox="0 0 106 23" role="img" aria-label="Development">
+  <path d="M4 .5H101L105.5 5V18l-4.5 4.5H4L.5 19V4Z" fill="#2A2116" stroke="#F2CA85" stroke-opacity=".45"/>
+  <path d="M7 11.5l2-2 2 2-2 2z" fill="#F2CA85"/>
+  <text x="16" y="15.5" fill="#F2CA85" font-family="Consolas, Liberation Mono, DejaVu Sans Mono, monospace" font-size="12" font-weight="700">Development</text>
+</svg>

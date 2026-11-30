@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="62" height="23" viewBox="0 0 62 23" role="img" aria-label="Katas">
+  <path d="M4 .5H57L61.5 5V18l-4.5 4.5H4L.5 19V4Z" fill="#1B232D" stroke="#AEBECD" stroke-opacity=".45"/>
+  <path d="M7 11.5l2-2 2 2-2 2z" fill="#AEBECD"/>
+  <text x="16" y="15.5" fill="#AEBECD" font-family="Consolas, Liberation Mono, DejaVu Sans Mono, monospace" font-size="12" font-weight="700">Katas</text>
+</svg>
