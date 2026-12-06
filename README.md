@@ -1,6 +1,5 @@
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!-- TZAYADET · PROFILE README                                      -->
-<!-- Original visual assets and My Way section preserved.          -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <p align="center">
