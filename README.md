@@ -665,35 +665,49 @@
         <img src="https://img.shields.io/badge/John_the_Ripper-555555?style=flat-square"/>
       </p>
     </td>
-    <td width="33%" valign="top">
-      <p align="center"><img src="assets/visual/details/labels/cybersecurity-network-cloud.svg" alt="CYBERSECURITY · NETWORK &amp; CLOUD"/></p>
-      <p align="center"><img src="assets/visual/details/network-topology.svg" width="100" height="100" alt="Animated network topology"/></p>
+    <td width="34%" valign="top">
+      <p align="center"><a href="#cti-stack"><img src="assets/visual/details/labels/stack-threat-intelligence.svg" alt="CYBERSECURITY · THREAT INTELLIGENCE"/></a></p>
+      <p align="center"><a href="https://giphy.com/gifs/scan-scanning-concentric-3S59TcvgxZK8kA45mu"><img src="https://media.giphy.com/media/3S59TcvgxZK8kA45mu/giphy.gif" width="100" height="100" style="border: 3px solid #00FF41; border-radius: 50%;" alt="Animated intelligence scanning visualization"/></a></p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Suricata-EF3B2D?style=flat-square"/>
-        <img src="https://img.shields.io/badge/Zeek-477A9F?style=flat-square"/>
-        <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-        <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-        <img src="https://img.shields.io/badge/VMware-607078?style=flat-square"/>
-        <img src="https://img.shields.io/badge/VirtualBox-183A61?style=flat-square"/>
+        <img src="https://img.shields.io/badge/Threat_Intelligence-6A5ACD?style=flat-square" alt="Threat Intelligence"/>
+        <img src="https://img.shields.io/badge/OSINT-2E8B57?style=flat-square" alt="OSINT"/>
+        <img src="https://img.shields.io/badge/OpenCTI-6A5ACD?style=flat-square" alt="OpenCTI"/>
+        <img src="https://img.shields.io/badge/MISP-6A5ACD?style=flat-square" alt="MISP"/>
+        <img src="https://img.shields.io/badge/IntelOwl-6A5ACD?style=flat-square" alt="IntelOwl"/>
+        <img src="https://img.shields.io/badge/SOCRadar-2E8B57?style=flat-square" alt="SOCRadar"/>
+        <img src="https://img.shields.io/badge/MITRE_ATT%26CK-6A5ACD?style=flat-square" alt="MITRE ATT&amp;CK"/>
+        <img src="https://img.shields.io/badge/STIX_%2F_TAXII-433568?style=flat-square" alt="STIX / TAXII"/>
+        <img src="https://img.shields.io/badge/Sigma_%2F_YARA-477A9F?style=flat-square" alt="Sigma / YARA"/>
+        <img src="https://img.shields.io/badge/Threat_Hunting-477A9F?style=flat-square" alt="Threat Hunting"/>
       </p>
+      <p align="center"><a href="#cti-stack">CTI lab &amp; full toolset</a></p>
     </td>
     <td width="33%" valign="top">
-      <p align="center"><img src="assets/visual/details/labels/cybersecurity-grc-intelligence.svg" alt="CYBERSECURITY · GRC &amp; INTELLIGENCE"/></p>
-      <p align="center"><a href="https://giphy.com/gifs/scan-scanning-concentric-3S59TcvgxZK8kA45mu"><img src="https://media.giphy.com/media/3S59TcvgxZK8kA45mu/giphy.gif" width="100" height="100" style="border: 3px solid #00FF41; border-radius: 50%;" alt="Animated intelligence scanning visualization"/></a></p>
+      <p align="center"><img src="assets/visual/details/labels/stack-grc-assurance.svg" alt="CYBERSECURITY · GRC &amp; ASSURANCE"/></p>
+      <p align="center"><img src="assets/visual/details/assurance-shield.svg" width="100" height="100" alt="Animated security assurance shield"/></p>
       <p align="center">
         <img src="https://img.shields.io/badge/ISO_27001-1F6FEB?style=flat-square"/>
         <img src="https://img.shields.io/badge/ENS-0B7A75?style=flat-square"/>
         <img src="https://img.shields.io/badge/Risk_Management-555555?style=flat-square"/>
-        <img src="https://img.shields.io/badge/Threat_Intelligence-6A5ACD?style=flat-square"/>
-        <img src="https://img.shields.io/badge/OSINT-2E8B57?style=flat-square"/>
         <img src="https://img.shields.io/badge/Security_Awareness-4169E1?style=flat-square"/>
         <img src="https://img.shields.io/badge/Psychology-Human_Factors-8A2BE2?style=flat-square"/>
       </p>
     </td>
   </tr>
 </table>
+
+<p align="center"><img src="assets/visual/details/labels/cybersecurity-network-cloud.svg" alt="CYBERSECURITY · NETWORK &amp; CLOUD"/></p>
+<p align="center"><img src="assets/visual/details/network-topology.svg" width="100" height="100" alt="Animated network topology"/></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Suricata-EF3B2D?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Zeek-477A9F?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VMware-607078?style=flat-square"/>
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=flat-square"/>
+</p>
 
 <p align="center"><img src="assets/visual/details/labels/programming-software-automation.svg" alt="PROGRAMMING · SOFTWARE &amp; AUTOMATION"/></p>
 <p align="center">
