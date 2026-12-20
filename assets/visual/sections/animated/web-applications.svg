@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="64" viewBox="0 0 960 64" role="img" aria-labelledby="title">
+  <title id="title">WEB APPLICATIONS &amp; INTERACTIVE PRODUCTS</title>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#101A16"/><stop offset=".47" stop-color="#090F0E"/><stop offset="1" stop-color="#07100D"/>
+    </linearGradient>
+    <linearGradient id="tint" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#64DBF4" stop-opacity="0"/><stop offset="1" stop-color="#64DBF4" stop-opacity=".14"/>
+    </linearGradient>
+    <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse">
+      <path d="M15 0H0V15" fill="none" stroke="#64DBF4" stroke-opacity=".16"/>
+    </pattern>
+    <clipPath id="frame"><path d="M14 1H940l19 19v30l-13 13H14L1 50V14Z"/></clipPath>
+    <linearGradient id="liquidTint" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#64DBF4" stop-opacity=".42"/><stop offset=".23" stop-color="#64DBF4" stop-opacity=".15"/><stop offset="1" stop-color="#020b0b" stop-opacity=".93"/></linearGradient>
+    <clipPath id="liquidText"><path d="M-30 55 Q90 45 210 55 T450 56 T690 52 T990 56V84H-30Z"><animate attributeName="d" dur="11.8s" begin="-2.28s" repeatCount="indefinite" keyTimes="0;.19;.34;.45;.53;.72;.88;1" calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1" values="M-30 55 Q90 45 210 55 T450 56 T690 52 T990 56V84H-30Z;M-30 55 Q90 45 210 55 T450 56 T690 52 T990 56V84H-30Z;M-30 29 Q90 25 210 33 T450 27 T690 34 T990 27V84H-30Z;M-30 9 Q90 -1 210 9 T450 10 T690 6 T990 10V84H-30Z;M-30 9 Q90 -1 210 9 T450 10 T690 6 T990 10V84H-30Z;M-30 37 Q90 33 210 41 T450 35 T690 42 T990 35V84H-30Z;M-30 55 Q90 45 210 55 T450 56 T690 52 T990 56V84H-30Z;M-30 55 Q90 45 210 55 T450 56 T690 52 T990 56V84H-30Z"/></path></clipPath>
+    <filter id="liquidGlow" x="-10%" y="-70%" width="120%" height="240%"><feGaussianBlur stdDeviation="1.25" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <path d="M14 1H940l19 19v30l-13 13H14L1 50V14Z" fill="url(#panel)" stroke="#64DBF4" stroke-opacity=".38"/>
+  <g clip-path="url(#frame)">
+    <path d="M665 1H940l19 19v30l-13 13H595Z" fill="url(#tint)"/>
+    <path d="M665 1H940l19 19v30l-13 13H595Z" fill="url(#grid)" opacity=".52"/>
+    <path d="M744 49h38l9-9h61l11 11h65M789 14h39l8 8h26l9-9h45M902 32h40" fill="none" stroke="#64DBF4" stroke-opacity=".46"/>
+    <path d="M1 14v36M14 1h53m810 62H946l13-13" fill="none" stroke="#64DBF4" stroke-width="2"/>
+    <path d="M68 17v30" stroke="#64DBF4" stroke-opacity=".44"/>
+    <g fill="#64DBF4"><circle cx="791" cy="40" r="2"/><circle cx="871" cy="13" r="2"/><circle cx="902" cy="32" r="2"/><path d="M924 27h3v10h-3zm6 0h3v10h-3zm6 0h3v10h-3z" opacity=".68"/></g>
+  </g>
+  <g transform="translate(36 32)" fill="none" stroke="#64DBF4">
+    <path d="M-24 -16h41l7 7v25h-41l-7-7z" opacity=".52"/>
+    <path d="M-24 -9v-7h9m30 32h9v-7" stroke-width="2"/>
+  </g>
+  <g transform="translate(23 19) scale(.8125)" fill="none" stroke="#64DBF4" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3" y="5" width="26" height="22" rx="2"/><path d="M3 11h26m-20 6 3 3-3 3m7 0h6"/>
+  </g>
+    <g clip-path="url(#frame)">
+    <path d="M-30 55 Q90 45 210 55 T450 56 T690 52 T990 56V84H-30Z" fill="url(#liquidTint)"><animate attributeName="d" dur="11.8s" begin="-2.28s" repeatCount="indefinite" keyTimes="0;.19;.34;.45;.53;.72;.88;1" calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1" values="M-30 55 Q90 45 210 55 T450 56 T690 52 T990 56V84H-30Z;M-30 55 Q90 45 210 55 T450 56 T690 52 T990 56V84H-30Z;M-30 29 Q90 25 210 33 T450 27 T690 34 T990 27V84H-30Z;M-30 9 Q90 -1 210 9 T450 10 T690 6 T990 10V84H-30Z;M-30 9 Q90 -1 210 9 T450 10 T690 6 T990 10V84H-30Z;M-30 37 Q90 33 210 41 T450 35 T690 42 T990 35V84H-30Z;M-30 55 Q90 45 210 55 T450 56 T690 52 T990 56V84H-30Z;M-30 55 Q90 45 210 55 T450 56 T690 52 T990 56V84H-30Z"/></path>
+  </g>
+  <text x="84" y="42" fill="#E3EDE9" font-family="Consolas, Liberation Mono, DejaVu Sans Mono, monospace" font-size="28" font-weight="700" letter-spacing=".4">WEB APPLICATIONS &amp; INTERACTIVE PRODUCTS</text>
+  <g clip-path="url(#liquidText)"><text x="84" y="42" fill="#64DBF4" stroke="#07110F" stroke-width=".75" paint-order="stroke" font-family="Consolas, Liberation Mono, DejaVu Sans Mono, monospace" font-size="28" font-weight="700" letter-spacing=".4">WEB APPLICATIONS &amp; INTERACTIVE PRODUCTS</text></g>
+  <g clip-path="url(#frame)">
+    <path d="M-30 55 Q90 45 210 55 T450 56 T690 52 T990 56" stroke="#64DBF4" stroke-width="1.65" stroke-opacity=".95" fill="none" filter="url(#liquidGlow)"><animate attributeName="d" dur="11.8s" begin="-2.28s" repeatCount="indefinite" keyTimes="0;.19;.34;.45;.53;.72;.88;1" calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1" values="M-30 55 Q90 45 210 55 T450 56 T690 52 T990 56;M-30 55 Q90 45 210 55 T450 56 T690 52 T990 56;M-30 29 Q90 25 210 33 T450 27 T690 34 T990 27;M-30 9 Q90 -1 210 9 T450 10 T690 6 T990 10;M-30 9 Q90 -1 210 9 T450 10 T690 6 T990 10;M-30 37 Q90 33 210 41 T450 35 T690 42 T990 35;M-30 55 Q90 45 210 55 T450 56 T690 52 T990 56;M-30 55 Q90 45 210 55 T450 56 T690 52 T990 56"/></path>
+  </g>
+</svg>
