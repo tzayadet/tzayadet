@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="164" viewBox="0 0 1200 164" role="img" aria-labelledby="title">
+<title id="title">The Matrix Has You</title>
+<defs>
+<linearGradient id="background" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#020605"/><stop offset="1" stop-color="#101e14"/></linearGradient>
+<linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#079c39"/><stop offset=".23" stop-color="#006b28"/><stop offset=".7" stop-color="#003a18"/><stop offset="1" stop-color="#001c0d"/></linearGradient>
+<pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#38bc65" stroke-opacity=".09"/></pattern>
+<clipPath id="frame"><path d="M13 1H1187L1199 13V151L1187 163H13L1 151V13Z"/></clipPath>
+<filter id="glow" x="-30%" y="-70%" width="160%" height="240%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="164" fill="url(#background)"/>
+<rect width="1200" height="164" fill="url(#grid)"/>
+<path d="M20 22H210M990 22h190M20 142h190M990 142h190" stroke="#2b8a4c" stroke-opacity=".5" stroke-width="1.5" fill="none"/>
+<g fill="#4fc87a" font-family="monospace" font-size="12" opacity=".27"><text x="35" y="46">01001101</text><text x="1083" y="46">01011000</text><text x="35" y="63">10100101</text><text x="1083" y="63">00110110</text></g>
+<text x="600" y="95" text-anchor="middle" fill="#00ff41" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="40" font-weight="700" letter-spacing="7" filter="url(#glow)">THE MATRIX HAS YOU</text>
+<g opacity=".7">
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 -108;0 -126;0 -78;0 0;0 0" keyTimes="0;.13;.40;.49;.60;.88;1" dur="9s" repeatCount="indefinite"/>
+<path d="M-50 150 Q75 112 200 142 T450 140 T700 141 T950 141 T1250 134 V330H-50Z" fill="#0b7d35">
+<animate attributeName="d" dur="5s" repeatCount="indefinite" values="M-50 150 Q75 112 200 142 T450 140 T700 141 T950 141 T1250 134 V330H-50Z;M-50 127 Q75 151 200 126 T450 139 T700 126 T950 144 T1250 138 V330H-50Z;M-50 150 Q75 112 200 142 T450 140 T700 141 T950 141 T1250 134 V330H-50Z"/>
+</path></g>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 -111;0 -137;0 -94;0 0;0 0" keyTimes="0;.18;.42;.50;.65;.90;1" dur="9s" repeatCount="indefinite"/>
+<path d="M-50 154 Q75 128 200 151 T450 149 T700 151 T950 150 T1250 147 V350H-50Z" fill="url(#water)">
+<animate attributeName="d" dur="4.6s" repeatCount="indefinite" values="M-50 154 Q75 128 200 151 T450 149 T700 151 T950 150 T1250 147 V350H-50Z;M-50 144 Q75 168 200 145 T450 150 T700 144 T950 152 T1250 142 V350H-50Z;M-50 154 Q75 128 200 151 T450 149 T700 151 T950 150 T1250 147 V350H-50Z"/>
+</path>
+<path d="M-50 154 Q75 128 200 151 T450 149 T700 151 T950 150 T1250 147" stroke="#31ff72" stroke-opacity=".9" stroke-width="2.5" fill="none" filter="url(#glow)">
+<animate attributeName="d" dur="4.6s" repeatCount="indefinite" values="M-50 154 Q75 128 200 151 T450 149 T700 151 T950 150 T1250 147;M-50 144 Q75 168 200 145 T450 150 T700 144 T950 152 T1250 142;M-50 154 Q75 128 200 151 T450 149 T700 151 T950 150 T1250 147"/>
+</path>
+<g fill="none" stroke="#37dc72" stroke-opacity=".22"><circle cx="185" cy="205" r="3"/><circle cx="350" cy="183" r="2"/><circle cx="572" cy="228" r="3"/><circle cx="790" cy="196" r="2"/><circle cx="970" cy="216" r="4"/><circle cx="1070" cy="178" r="2"/><animateTransform attributeName="transform" type="translate" values="0 10;0 -8;0 10" dur="3s" repeatCount="indefinite"/></g>
+</g>
+</g>
+<path d="M13 1H1187L1199 13V151L1187 163H13L1 151V13Z" stroke="#00ff41" stroke-opacity=".55" fill="none" stroke-width="2"/>
+</svg>
