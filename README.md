@@ -44,12 +44,11 @@
 </table>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/FOCUS-OFFENSIVE_SECURITY-101010?style=flat-square&labelColor=050805&color=00FF41"/>
-  <a href="#cti-stack"><img src="https://img.shields.io/badge/FOCUS-THREAT_INTELLIGENCE_%2F_OSINT-101010?style=flat-square&labelColor=050805&color=00FF41"/></a>
-  <img src="https://img.shields.io/badge/FOCUS-PYTHON_%2F_SECURITY_ENGINEERING-101010?style=flat-square&labelColor=050805&color=00FF41"/>
-  <img src="https://img.shields.io/badge/FOCUS-GRC_%2F_SECURITY_ASSURANCE-101010?style=flat-square&labelColor=050805&color=00FF41"/>
-  <img src="https://img.shields.io/badge/ENVIRONMENTS-REGULATED_%2F_CRITICAL_INFRASTRUCTURE-101010?style=flat-square&labelColor=050805&color=00FF41"/>
-  <img src="https://img.shields.io/badge/PRACTICE-GLOBAL_SECURITY-101010?style=flat-square&labelColor=050805&color=00FF41"/>
+  <a href="#cybersecurity"><img src="https://img.shields.io/badge/OFFENSIVE_SECURITY-145C34?style=flat-square" alt="OFFENSIVE SECURITY"/></a>
+  <a href="#cti-stack"><img src="https://img.shields.io/badge/THREAT_INTELLIGENCE_%2F_OSINT-433568?style=flat-square" alt="THREAT INTELLIGENCE / OSINT"/></a>
+  <a href="#programming"><img src="https://img.shields.io/badge/SECURITY_ENGINEERING_%2F_PYTHON-16485A?style=flat-square" alt="SECURITY ENGINEERING / PYTHON"/></a>
+  <a href="#technical-stack"><img src="https://img.shields.io/badge/GRC_%2F_SECURITY_ASSURANCE-514023?style=flat-square" alt="GRC / SECURITY ASSURANCE"/></a>
+  <img src="https://img.shields.io/badge/REGULATED_%2F_CRITICAL_INFRASTRUCTURE-263E39?style=flat-square" alt="REGULATED / CRITICAL INFRASTRUCTURE"/>
 </p>
 
 ---
@@ -114,8 +113,6 @@
 ## ![PROGRAMMING](assets/visual/sections/programming.svg)
 
 <p align="center"><sub>WEB APPLICATIONS · DESKTOP APPLICATIONS · PYTHON · JAVA · JAVASCRIPT · AUTOMATION</sub></p>
-
-Projects focused on building applications, interfaces, utilities and automation workflows. Security-related products are classified by their primary purpose in the Cybersecurity section.
 
 <a id="web-applications"></a>
 <a id="web-applications--interactive-products"></a>
@@ -368,8 +365,6 @@ Projects focused on building applications, interfaces, utilities and automation 
 
 <p align="center"><sub>OFFENSIVE SECURITY · OSINT · SECURITY ENGINEERING · GRC · THREAT INTELLIGENCE</sub></p>
 
-Projects focused on security assessment, intelligence, defensive engineering, compliance and controlled security research.
-
 <a id="local-ai"></a>
 <a id="local-ai--llm-engineering"></a>
 
@@ -540,14 +535,10 @@ Projects focused on security assessment, intelligence, defensive engineering, co
 
 ---
 
-<p align="center"><sub>HYBRID PROJECTS: Honey Recruiting Cyber combines programming with cybersecurity recruitment research; CyberOps Monitor combines application programming with security-monitoring concepts.</sub></p>
-
 <a id="technical-stack"></a>
 <a id="-technical-stack-"></a>
 
 ## ![TECHNICAL STACK](assets/visual/sections/technical-stack.svg)
-
-<p align="center"><sub>SEPARATE SPECIALISMS · SHARED ENGINEERING FOUNDATION</sub></p>
 
 <table>
   <tr>
@@ -570,7 +561,7 @@ Projects focused on security assessment, intelligence, defensive engineering, co
     </td>
     <td width="33%" valign="top">
       <p align="center"><img src="assets/visual/details/labels/cybersecurity-network-cloud.svg" alt="CYBERSECURITY · NETWORK &amp; CLOUD"/></p>
-      <p align="center"><a href="https://giphy.com/gifs/1-0-01-f74WQIhbzBKAusL2v1"><img src="https://media.giphy.com/media/f74WQIhbzBKAusL2v1/giphy.gif" width="100" height="100" style="border: 3px solid #00FF41; border-radius: 50%;" alt="Animated data centre and cloud network"/></a></p>
+      <p align="center"><img src="assets/visual/details/network-topology.svg" width="100" height="100" alt="Animated network topology"/></p>
       <p align="center">
         <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white"/>
         <img src="https://img.shields.io/badge/Suricata-EF3B2D?style=flat-square"/>
@@ -600,7 +591,7 @@ Projects focused on security assessment, intelligence, defensive engineering, co
 
 <a id="cti-stack"></a>
 
-<p align="center"><img src="https://img.shields.io/badge/CYBERSECURITY-THREAT_INTELLIGENCE-6A5ACD?style=for-the-badge&labelColor=050805" alt="CYBERSECURITY · THREAT INTELLIGENCE"/></p>
+<p align="center"><img src="assets/visual/details/labels/cybersecurity-cti.svg" alt="CYBERSECURITY · THREAT INTELLIGENCE"/></p>
 <p align="center"><sub>PERSONAL LAB PRACTICE · INTELLIGENCE SOURCES · ANALYTICAL FRAMEWORKS</sub></p>
 
 <table>
@@ -688,21 +679,13 @@ Projects focused on security assessment, intelligence, defensive engineering, co
 
 <p align="center"><img src="assets/visual/details/labels/programming-software-automation.svg" alt="PROGRAMMING · SOFTWARE &amp; AUTOMATION"/></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL"/> <img src="https://img.shields.io/badge/PostgreSQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
   <img src="https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white"/>
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white"/>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black"/>
   <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white"/>  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/></p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" width="58" alt="Python"/>
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" width="58" alt="Linux"/>
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white" width="58" alt="Bash"/>
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/PostgreSQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" width="58" alt="PostgreSQL"/>
-</p>
+
 
 ---
 
@@ -721,7 +704,7 @@ Projects focused on security assessment, intelligence, defensive engineering, co
     <td>Linux environments · enumeration · web security · network analysis</td>
   </tr>
   <tr>
-    <td><strong>CTI LAB</strong></td>
+    <td><img src="assets/visual/details/labels/cti-lab.svg" alt="CTI LAB"/></td>
     <td>Personal Kali Linux lab · IOC enrichment · STIX/TAXII workflows · ATT&amp;CK mapping · log correlation · detection rules · intelligence reporting</td>
   </tr>
   <tr>
@@ -770,9 +753,8 @@ Projects focused on security assessment, intelligence, defensive engineering, co
 
 <p align="center">
   <img src="https://img.shields.io/github/followers/tzayadet?style=for-the-badge&color=00FF41&label=FOLLOWERS&logo=github&logoColor=black&labelColor=050805" alt="GitHub followers"/>
-  <img src="https://img.shields.io/github/stars/tzayadet?style=for-the-badge&color=FF6B35&label=STARS&logo=github&logoColor=white&labelColor=050805" alt="GitHub stars"/>
-  <img src="https://img.shields.io/badge/GITHUB-PROFILE-00FF41?style=for-the-badge&labelColor=050805" alt="Profile views"/>
 </p>
+
 ---
 
 <a id="my-way"></a>
@@ -783,8 +765,6 @@ Projects focused on security assessment, intelligence, defensive engineering, co
 <p align="center">
   <a href="https://youtu.be/JYS_pOhiHEA?si=0qsuTaiakxEuORXi"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=18&pause=1200&color=00FF41&center=true&width=700&lines=SHOW+ME+THE+FIRE+AND+I+WILL+EMBRACE+IT+WITHOUT+CONDITIONS_" alt="My Way motto"/></a>
 </p>
-
-<p align="center">▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼▲▼</p>
 
 <table>
   <tr>
@@ -818,7 +798,7 @@ Projects focused on security assessment, intelligence, defensive engineering, co
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/visual/footer-banner.svg" width="100%" alt="Matrix footer"/>
+  <img src="assets/visual/matrix-undertow.svg" width="100%" alt="Matrix footer"/>
 </p>
 
 <p align="center">
