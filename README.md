@@ -21,6 +21,16 @@
   <a href="https://tzayadet.github.io/CTF/"><img src="https://img.shields.io/badge/CTF-Arena-BE9BFC?style=for-the-badge&amp;labelColor=161322" alt="CTF Arena"/></a>
 </p>
 
+<a id="index"></a>
+<p align="center">
+  <a href="#perfil"><img src="assets/visual/details/labels/jump-profile.svg" alt="PROFILE"/></a>
+  <a href="#cti-stack"><img src="assets/visual/details/labels/jump-cti.svg" alt="CTI LAB"/></a>
+  <a href="#project-portfolio"><img src="assets/visual/details/labels/jump-projects.svg" alt="PROJECTS"/></a>
+  <a href="#technical-stack"><img src="assets/visual/details/labels/jump-stack.svg" alt="TECH STACK"/></a>
+  <a href="#ctf-labs-practice"><img src="assets/visual/details/labels/jump-labs.svg" alt="LABS / CTF"/></a>
+  <a href="#my-way"><img src="assets/visual/details/labels/jump-my-way.svg" alt="MY WAY"/></a>
+</p>
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/visual/divider.svg" width="100%" alt="Animated green divider"/>
 </p>
@@ -33,9 +43,9 @@
   <tr>
     <td width="78%" valign="middle">
       <p><img src="assets/visual/details/labels/ciberseguridad-programaci-n-sistemas.svg" alt="Ciberseguridad · Programación · Sistemas"/></p>
-      <p>Trabajo en ciberseguridad, con orientación hacia la seguridad ofensiva, inteligencia de amenazas y seguridad técnica. Mi experiencia en administración de sistemas y análisis de riesgos me ayuda a documentar los hallazgos y su impacto.</p>
-      <p>Uso Python para automatizar análisis, desarrollar utilidades y trabajar con datos de seguridad y OSINT. También trabajo con Java, JavaScript, TypeScript, SQL, Linux y Windows. Mi formación en psicología aporta contexto al análisis del factor humano.</p>
-      <p>Actualmente profundizo en CTI mediante un laboratorio propio en Kali Linux, centrado en el enriquecimiento de indicadores, análisis de amenazas, correlación de eventos y Threat Hunting.</p>
+      <p>Consultora de ciberseguridad con experiencia en GRC, administración de sistemas y evaluación de controles técnicos. Mi foco de especialización es la inteligencia de amenazas (CTI), la seguridad ofensiva y la investigación técnica.</p>
+      <p>Desarrollo herramientas y automatizaciones con Python, trabajo con Linux, Windows, SQL, Java, JavaScript y TypeScript. Mi formación en psicología aporta una perspectiva adicional sobre el factor humano y el comportamiento adversario.</p>
+      <p>En mi laboratorio propio de Kali Linux practico investigación de amenazas, enriquecimiento de IoCs, análisis de TTPs, correlación de eventos y Threat Hunting.</p>
     </td>
     <td width="22%" align="center" valign="middle">
       <img src="https://raw.githubusercontent.com/tzayadet/profile/main/n1.gif" width="138" alt=""/>
@@ -94,6 +104,100 @@
 <p align="center">
   <a href="https://youtu.be/FYrVJ2Dp4X0?si=gSedQ1BfFPQ8w9Jy"><img src="https://giffiles.alphacoders.com/137/13779.gif" width="300" alt="YoruichiFun"/></a>
 </p>
+
+---
+
+<a id="cti-stack"></a>
+
+## ![THREAT INTELLIGENCE · CTI](assets/visual/sections/animated/threat-intelligence.svg)
+<p>Personal Kali Linux lab for structured threat intelligence analysis, enrichment and detection workflows.</p>
+
+<p align="center"><img src="assets/visual/cti-workflow.svg" width="100%" alt="CTI lab workflow: collect indicators, enrich context, correlate events, assess TTPs and confidence, report findings"/></p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>INTELLIGENCE PLATFORMS &amp; AUTOMATION</strong></p>
+      <p><img src="https://img.shields.io/badge/OpenCTI-6A5ACD?style=flat-square" alt="OpenCTI"/>
+        <img src="https://img.shields.io/badge/MISP-6A5ACD?style=flat-square" alt="MISP"/>
+        <img src="https://img.shields.io/badge/IntelOwl-6A5ACD?style=flat-square" alt="IntelOwl"/>
+        <img src="https://img.shields.io/badge/PyMISP-6A5ACD?style=flat-square" alt="PyMISP"/></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>INTELLIGENCE SOURCES &amp; OSINT</strong></p>
+      <p><img src="https://img.shields.io/badge/SOCRadar%20%2F%20IOC%20Radar-2E8B57?style=flat-square" alt="SOCRadar / IOC Radar"/>
+        <img src="https://img.shields.io/badge/Google_Dorking-2E8B57?style=flat-square" alt="Google Dorking"/>
+        <img src="https://img.shields.io/badge/VirusTotal-2E8B57?style=flat-square" alt="VirusTotal"/>
+        <img src="https://img.shields.io/badge/urlscan.io-2E8B57?style=flat-square" alt="urlscan.io"/>
+        <img src="https://img.shields.io/badge/AbuseIPDB-2E8B57?style=flat-square" alt="AbuseIPDB"/>
+        <img src="https://img.shields.io/badge/AlienVault_OTX-2E8B57?style=flat-square" alt="AlienVault OTX"/>
+        <img src="https://img.shields.io/badge/URLhaus-2E8B57?style=flat-square" alt="URLhaus"/>
+        <img src="https://img.shields.io/badge/ThreatFox-2E8B57?style=flat-square" alt="ThreatFox"/>
+        <img src="https://img.shields.io/badge/MalwareBazaar-2E8B57?style=flat-square" alt="MalwareBazaar"/>
+        <img src="https://img.shields.io/badge/GreyNoise-2E8B57?style=flat-square" alt="GreyNoise"/>
+        <img src="https://img.shields.io/badge/Shodan-2E8B57?style=flat-square" alt="Shodan"/>
+        <img src="https://img.shields.io/badge/ICANN_Lookup-2E8B57?style=flat-square" alt="ICANN Lookup"/>
+        <img src="https://img.shields.io/badge/IPinfo-2E8B57?style=flat-square" alt="IPinfo"/>
+        <img src="https://img.shields.io/badge/Cisco_Talos-2E8B57?style=flat-square" alt="Cisco Talos"/></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>FRAMEWORKS &amp; INTELLIGENCE STANDARDS</strong></p>
+      <p><img src="https://img.shields.io/badge/STIX_2.1-6A5ACD?style=flat-square" alt="STIX 2.1"/>
+        <img src="https://img.shields.io/badge/TAXII_2-6A5ACD?style=flat-square" alt="TAXII 2"/>
+        <img src="https://img.shields.io/badge/MITRE_ATT%26CK-6A5ACD?style=flat-square" alt="MITRE ATT&amp;CK"/>
+        <img src="https://img.shields.io/badge/ATT%26CK_Navigator-6A5ACD?style=flat-square" alt="ATT&amp;CK Navigator"/>
+        <img src="https://img.shields.io/badge/MITRE_D3FEND-6A5ACD?style=flat-square" alt="MITRE D3FEND"/>
+        <img src="https://img.shields.io/badge/Cyber_Kill_Chain-6A5ACD?style=flat-square" alt="Cyber Kill Chain"/>
+        <img src="https://img.shields.io/badge/Pyramid_of_Pain-6A5ACD?style=flat-square" alt="Pyramid of Pain"/>
+        <img src="https://img.shields.io/badge/TLP_2.0-6A5ACD?style=flat-square" alt="TLP 2.0"/></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>HUNTING &amp; DETECTION</strong></p>
+      <p><img src="https://img.shields.io/badge/Elasticsearch-477A9F?style=flat-square" alt="Elasticsearch"/>
+        <img src="https://img.shields.io/badge/Kibana-477A9F?style=flat-square" alt="Kibana"/>
+        <img src="https://img.shields.io/badge/OpenSearch-477A9F?style=flat-square" alt="OpenSearch"/>
+        <img src="https://img.shields.io/badge/OpenSearch_Dashboards-477A9F?style=flat-square" alt="OpenSearch Dashboards"/>
+        <img src="https://img.shields.io/badge/Sigma-477A9F?style=flat-square" alt="Sigma"/>
+        <img src="https://img.shields.io/badge/YARA-477A9F?style=flat-square" alt="YARA"/>
+        <img src="https://img.shields.io/badge/YARA--X-477A9F?style=flat-square" alt="YARA-X"/>
+        <img src="https://img.shields.io/badge/Suricata-477A9F?style=flat-square" alt="Suricata"/>
+        <img src="https://img.shields.io/badge/Zeek-477A9F?style=flat-square" alt="Zeek"/>
+        <img src="https://img.shields.io/badge/Sysmon_for_Linux-477A9F?style=flat-square" alt="Sysmon for Linux"/>
+        <img src="https://img.shields.io/badge/Wireshark-477A9F?style=flat-square" alt="Wireshark"/>
+        <img src="https://img.shields.io/badge/tshark-477A9F?style=flat-square" alt="tshark"/>
+        <img src="https://img.shields.io/badge/tcpdump-477A9F?style=flat-square" alt="tcpdump"/></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong>INVESTIGATION &amp; DFIR</strong></p>
+      <p><img src="https://img.shields.io/badge/TheHive-0B7A75?style=flat-square" alt="TheHive"/>
+        <img src="https://img.shields.io/badge/Cortex-0B7A75?style=flat-square" alt="Cortex"/>
+        <img src="https://img.shields.io/badge/Velociraptor-0B7A75?style=flat-square" alt="Velociraptor"/>
+        <img src="https://img.shields.io/badge/CyberChef-0B7A75?style=flat-square" alt="CyberChef"/>
+        <img src="https://img.shields.io/badge/capa-0B7A75?style=flat-square" alt="capa"/>
+        <img src="https://img.shields.io/badge/ExifTool-0B7A75?style=flat-square" alt="ExifTool"/>
+        <img src="https://img.shields.io/badge/oletools-0B7A75?style=flat-square" alt="oletools"/>
+        <img src="https://img.shields.io/badge/PDFiD-0B7A75?style=flat-square" alt="PDFiD"/></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong>VULNERABILITY INTELLIGENCE</strong></p>
+      <p><img src="https://img.shields.io/badge/CVE-4A7C59?style=flat-square" alt="CVE"/>
+        <img src="https://img.shields.io/badge/CVSS-4A7C59?style=flat-square" alt="CVSS"/>
+        <img src="https://img.shields.io/badge/CISA_KEV-4A7C59?style=flat-square" alt="CISA KEV"/>
+        <img src="https://img.shields.io/badge/EPSS-4A7C59?style=flat-square" alt="EPSS"/>
+        <img src="https://img.shields.io/badge/NVD-4A7C59?style=flat-square" alt="NVD"/>
+        <img src="https://img.shields.io/badge/OSV-4A7C59?style=flat-square" alt="OSV"/>
+        <img src="https://img.shields.io/badge/CycloneDX-4A7C59?style=flat-square" alt="CycloneDX"/></p>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>IOC ENRICHMENT · TTP MAPPING · CAMPAIGN ANALYSIS · LOG CORRELATION · THREAT HUNTING · INTELLIGENCE REPORTING</sub></p>
+
+<p><strong>Related projects:</strong> <a href="https://github.com/tzayadet/OSINT-Correlator">DNS Intelligence &amp; Enrichment</a> · <a href="https://github.com/tzayadet/Threat-Hunting-_GLASS-SENTINEL">Glass Sentinel · Threat Hunting</a> · <a href="https://github.com/tzayadet/Pipeline-de-Logs">JSONL Detection Engine</a></p>
 
 ---
 
@@ -535,6 +639,8 @@
 
 ---
 
+<p align="right"><a href="#index">Back to navigation ↑</a></p>
+
 <a id="technical-stack"></a>
 <a id="-technical-stack-"></a>
 
@@ -589,94 +695,6 @@
   </tr>
 </table>
 
-<a id="cti-stack"></a>
-
-<p align="center"><img src="assets/visual/details/labels/cybersecurity-cti.svg" alt="CYBERSECURITY · THREAT INTELLIGENCE"/></p>
-<p align="center"><sub>PERSONAL LAB PRACTICE · INTELLIGENCE SOURCES · ANALYTICAL FRAMEWORKS</sub></p>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>INTELLIGENCE PLATFORMS &amp; AUTOMATION</strong></p>
-      <p><img src="https://img.shields.io/badge/OpenCTI-6A5ACD?style=flat-square" alt="OpenCTI"/>
-        <img src="https://img.shields.io/badge/MISP-6A5ACD?style=flat-square" alt="MISP"/>
-        <img src="https://img.shields.io/badge/IntelOwl-6A5ACD?style=flat-square" alt="IntelOwl"/>
-        <img src="https://img.shields.io/badge/PyMISP-6A5ACD?style=flat-square" alt="PyMISP"/></p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>INTELLIGENCE SOURCES &amp; OSINT</strong></p>
-      <p><img src="https://img.shields.io/badge/SOCRadar%20%2F%20IOC%20Radar-2E8B57?style=flat-square" alt="SOCRadar / IOC Radar"/>
-        <img src="https://img.shields.io/badge/Google_Dorking-2E8B57?style=flat-square" alt="Google Dorking"/>
-        <img src="https://img.shields.io/badge/VirusTotal-2E8B57?style=flat-square" alt="VirusTotal"/>
-        <img src="https://img.shields.io/badge/urlscan.io-2E8B57?style=flat-square" alt="urlscan.io"/>
-        <img src="https://img.shields.io/badge/AbuseIPDB-2E8B57?style=flat-square" alt="AbuseIPDB"/>
-        <img src="https://img.shields.io/badge/AlienVault_OTX-2E8B57?style=flat-square" alt="AlienVault OTX"/>
-        <img src="https://img.shields.io/badge/URLhaus-2E8B57?style=flat-square" alt="URLhaus"/>
-        <img src="https://img.shields.io/badge/ThreatFox-2E8B57?style=flat-square" alt="ThreatFox"/>
-        <img src="https://img.shields.io/badge/MalwareBazaar-2E8B57?style=flat-square" alt="MalwareBazaar"/>
-        <img src="https://img.shields.io/badge/GreyNoise-2E8B57?style=flat-square" alt="GreyNoise"/>
-        <img src="https://img.shields.io/badge/Shodan-2E8B57?style=flat-square" alt="Shodan"/>
-        <img src="https://img.shields.io/badge/ICANN_Lookup-2E8B57?style=flat-square" alt="ICANN Lookup"/>
-        <img src="https://img.shields.io/badge/IPinfo-2E8B57?style=flat-square" alt="IPinfo"/>
-        <img src="https://img.shields.io/badge/Cisco_Talos-2E8B57?style=flat-square" alt="Cisco Talos"/></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>FRAMEWORKS &amp; INTELLIGENCE STANDARDS</strong></p>
-      <p><img src="https://img.shields.io/badge/STIX_2.1-6A5ACD?style=flat-square" alt="STIX 2.1"/>
-        <img src="https://img.shields.io/badge/TAXII_2-6A5ACD?style=flat-square" alt="TAXII 2"/>
-        <img src="https://img.shields.io/badge/MITRE_ATT%26CK-6A5ACD?style=flat-square" alt="MITRE ATT&amp;CK"/>
-        <img src="https://img.shields.io/badge/ATT%26CK_Navigator-6A5ACD?style=flat-square" alt="ATT&amp;CK Navigator"/>
-        <img src="https://img.shields.io/badge/MITRE_D3FEND-6A5ACD?style=flat-square" alt="MITRE D3FEND"/>
-        <img src="https://img.shields.io/badge/Cyber_Kill_Chain-6A5ACD?style=flat-square" alt="Cyber Kill Chain"/>
-        <img src="https://img.shields.io/badge/Pyramid_of_Pain-6A5ACD?style=flat-square" alt="Pyramid of Pain"/>
-        <img src="https://img.shields.io/badge/TLP_2.0-6A5ACD?style=flat-square" alt="TLP 2.0"/></p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>HUNTING &amp; DETECTION</strong></p>
-      <p><img src="https://img.shields.io/badge/Elasticsearch-477A9F?style=flat-square" alt="Elasticsearch"/>
-        <img src="https://img.shields.io/badge/Kibana-477A9F?style=flat-square" alt="Kibana"/>
-        <img src="https://img.shields.io/badge/OpenSearch-477A9F?style=flat-square" alt="OpenSearch"/>
-        <img src="https://img.shields.io/badge/OpenSearch_Dashboards-477A9F?style=flat-square" alt="OpenSearch Dashboards"/>
-        <img src="https://img.shields.io/badge/Sigma-477A9F?style=flat-square" alt="Sigma"/>
-        <img src="https://img.shields.io/badge/YARA-477A9F?style=flat-square" alt="YARA"/>
-        <img src="https://img.shields.io/badge/YARA--X-477A9F?style=flat-square" alt="YARA-X"/>
-        <img src="https://img.shields.io/badge/Suricata-477A9F?style=flat-square" alt="Suricata"/>
-        <img src="https://img.shields.io/badge/Zeek-477A9F?style=flat-square" alt="Zeek"/>
-        <img src="https://img.shields.io/badge/Sysmon_for_Linux-477A9F?style=flat-square" alt="Sysmon for Linux"/>
-        <img src="https://img.shields.io/badge/Wireshark-477A9F?style=flat-square" alt="Wireshark"/>
-        <img src="https://img.shields.io/badge/tshark-477A9F?style=flat-square" alt="tshark"/>
-        <img src="https://img.shields.io/badge/tcpdump-477A9F?style=flat-square" alt="tcpdump"/></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <p><strong>INVESTIGATION &amp; DFIR</strong></p>
-      <p><img src="https://img.shields.io/badge/TheHive-0B7A75?style=flat-square" alt="TheHive"/>
-        <img src="https://img.shields.io/badge/Cortex-0B7A75?style=flat-square" alt="Cortex"/>
-        <img src="https://img.shields.io/badge/Velociraptor-0B7A75?style=flat-square" alt="Velociraptor"/>
-        <img src="https://img.shields.io/badge/CyberChef-0B7A75?style=flat-square" alt="CyberChef"/>
-        <img src="https://img.shields.io/badge/capa-0B7A75?style=flat-square" alt="capa"/>
-        <img src="https://img.shields.io/badge/ExifTool-0B7A75?style=flat-square" alt="ExifTool"/>
-        <img src="https://img.shields.io/badge/oletools-0B7A75?style=flat-square" alt="oletools"/>
-        <img src="https://img.shields.io/badge/PDFiD-0B7A75?style=flat-square" alt="PDFiD"/></p>
-    </td>
-    <td width="50%" valign="top">
-      <p><strong>VULNERABILITY INTELLIGENCE</strong></p>
-      <p><img src="https://img.shields.io/badge/CVE-4A7C59?style=flat-square" alt="CVE"/>
-        <img src="https://img.shields.io/badge/CVSS-4A7C59?style=flat-square" alt="CVSS"/>
-        <img src="https://img.shields.io/badge/CISA_KEV-4A7C59?style=flat-square" alt="CISA KEV"/>
-        <img src="https://img.shields.io/badge/EPSS-4A7C59?style=flat-square" alt="EPSS"/>
-        <img src="https://img.shields.io/badge/NVD-4A7C59?style=flat-square" alt="NVD"/>
-        <img src="https://img.shields.io/badge/OSV-4A7C59?style=flat-square" alt="OSV"/>
-        <img src="https://img.shields.io/badge/CycloneDX-4A7C59?style=flat-square" alt="CycloneDX"/></p>
-    </td>
-  </tr>
-</table>
-
-<p align="center"><sub>IOC ENRICHMENT · TTP MAPPING · CAMPAIGN ANALYSIS · LOG CORRELATION · THREAT HUNTING · INTELLIGENCE REPORTING</sub></p>
-
 <p align="center"><img src="assets/visual/details/labels/programming-software-automation.svg" alt="PROGRAMMING · SOFTWARE &amp; AUTOMATION"/></p>
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
@@ -728,6 +746,8 @@
     <img src="https://img.shields.io/badge/CTI%20ACADEMY-ANALYST%20PROFILE-173A5E?style=for-the-badge" alt="View tzayadet's CTI Academy profile"/>
   </a>
 </p>
+
+<p align="right"><a href="#index">Back to navigation ↑</a></p>
 
 ---
 
