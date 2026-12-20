@@ -3,7 +3,7 @@
 <!-- ═══════════════════════════════════════════════════════════════ -->
 
 <p align="center">
-  <a href="https://youtu.be/sr2wB9s3q4o?si=RC6ZZ1_PBcasV4TZ"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/visual/header-banner.svg" width="100%" alt="Tzayadet profile banner"/></a>
+  <a href="https://youtu.be/sr2wB9s3q4o?si=RC6ZZ1_PBcasV4TZ"><img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/visual/animated-header-banner.svg" width="100%" alt="Tzayadet profile banner"/></a>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 
 <a id="perfil"></a>
 
-## ![PERFIL](assets/visual/sections/perfil.svg)
+## ![PERFIL](assets/visual/sections/animated/perfil.svg)
 
 <table>
   <tr>
@@ -56,7 +56,7 @@
 <a id="interests"></a>
 <a id="-areas-of-interest-"></a>
 
-## ![INTERESTS](assets/visual/sections/interests.svg)
+## ![INTERESTS](assets/visual/sections/animated/interests.svg)
 
 <table>
   <tr>
@@ -100,7 +100,7 @@
 <a id="project-portfolio"></a>
 <a id="-project-portfolio-"></a>
 
-## ![PROJECT PORTFOLIO](assets/visual/sections/project-portfolio.svg)
+## ![PROJECT PORTFOLIO](assets/visual/sections/animated/project-portfolio.svg)
 
 <p><a href="#programming"><img src="assets/visual/details/labels/nav-programming.svg" alt="Programming"/></a> <a href="#cybersecurity"><img src="assets/visual/details/labels/nav-cybersecurity.svg" alt="Cybersecurity"/></a> <a href="https://github.com/tzayadet?tab=repositories"><img src="assets/visual/details/labels/nav-all-repositories.svg" alt="All repositories"/></a></p>
 
@@ -110,14 +110,14 @@
 
 <a id="-01--programming-"></a>
 
-## ![PROGRAMMING](assets/visual/sections/programming.svg)
+## ![PROGRAMMING](assets/visual/sections/animated/programming.svg)
 
 <p align="center"><sub>WEB APPLICATIONS · DESKTOP APPLICATIONS · PYTHON · JAVA · JAVASCRIPT · AUTOMATION</sub></p>
 
 <a id="web-applications"></a>
 <a id="web-applications--interactive-products"></a>
 
-### ![WEB APPLICATIONS & INTERACTIVE PRODUCTS](assets/visual/sections/web-applications.svg)
+### ![WEB APPLICATIONS & INTERACTIVE PRODUCTS](assets/visual/sections/animated/web-applications.svg)
 
 <table>
   <tr>
@@ -251,7 +251,7 @@
 <a id="desktop-automation"></a>
 <a id="desktop-applications--automation"></a>
 
-### ![DESKTOP APPLICATIONS & AUTOMATION](assets/visual/sections/desktop-automation.svg)
+### ![DESKTOP APPLICATIONS & AUTOMATION](assets/visual/sections/animated/desktop-automation.svg)
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -294,7 +294,7 @@
 <a id="programming-practice"></a>
 <a id="programming-learning--practice"></a>
 
-### ![PROGRAMMING LEARNING & PRACTICE](assets/visual/sections/programming-practice.svg)
+### ![PROGRAMMING LEARNING & PRACTICE](assets/visual/sections/animated/programming-practice.svg)
 
 <table>
   <tr>
@@ -361,14 +361,14 @@
 
 <a id="-02--cybersecurity-"></a>
 
-## ![CYBERSECURITY](assets/visual/sections/cybersecurity.svg)
+## ![CYBERSECURITY](assets/visual/sections/animated/cybersecurity.svg)
 
 <p align="center"><sub>OFFENSIVE SECURITY · OSINT · SECURITY ENGINEERING · GRC · THREAT INTELLIGENCE</sub></p>
 
 <a id="local-ai"></a>
 <a id="local-ai--llm-engineering"></a>
 
-### ![LOCAL AI & LLM ENGINEERING](assets/visual/sections/local-ai.svg)
+### ![LOCAL AI & LLM ENGINEERING](assets/visual/sections/animated/local-ai.svg)
 
 <table>
   <tr>
@@ -384,7 +384,7 @@
 <a id="security-operations"></a>
 <a id="security-operations-grc--compliance"></a>
 
-### ![SECURITY OPERATIONS, GRC & COMPLIANCE](assets/visual/sections/security-operations.svg)
+### ![SECURITY OPERATIONS, GRC & COMPLIANCE](assets/visual/sections/animated/security-operations.svg)
 
 <table>
   <tr>
@@ -428,7 +428,7 @@
 <a id="osint-forensics"></a>
 <a id="osint-forensics--security-engineering"></a>
 
-### ![OSINT, FORENSICS & SECURITY ENGINEERING](assets/visual/sections/osint-forensics.svg)
+### ![OSINT, FORENSICS & SECURITY ENGINEERING](assets/visual/sections/animated/osint-forensics.svg)
 
 <table>
   <tr>
@@ -486,7 +486,7 @@
 <a id="training"></a>
 <a id="training-ctf--academic-work"></a>
 
-### ![TRAINING, CTF & ACADEMIC WORK](assets/visual/sections/training.svg)
+### ![TRAINING, CTF & ACADEMIC WORK](assets/visual/sections/animated/training.svg)
 
 <table>
   <tr>
@@ -538,7 +538,7 @@
 <a id="technical-stack"></a>
 <a id="-technical-stack-"></a>
 
-## ![TECHNICAL STACK](assets/visual/sections/technical-stack.svg)
+## ![TECHNICAL STACK](assets/visual/sections/animated/technical-stack.svg)
 
 <table>
   <tr>
@@ -692,7 +692,7 @@
 <a id="ctf-labs-practice"></a>
 <a id="-ctf--labs--practice-"></a>
 
-## ![CTF · LABS · PRACTICE](assets/visual/sections/ctf-labs-practice.svg)
+## ![CTF · LABS · PRACTICE](assets/visual/sections/animated/ctf-labs-practice.svg)
 
 <table>
   <tr>
@@ -734,7 +734,7 @@
 <a id="github-activity"></a>
 <a id="-github-activity-"></a>
 
-## ![GITHUB ACTIVITY](assets/visual/sections/github-activity.svg)
+## ![GITHUB ACTIVITY](assets/visual/sections/animated/github-activity.svg)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/activity/repository-stats.svg" width="100%" alt="GitHub repository overview"/>
@@ -760,7 +760,7 @@
 <a id="my-way"></a>
 <a id="-my-way-"></a>
 
-## ![MY WAY](assets/visual/sections/my-way.svg)
+## ![MY WAY](assets/visual/sections/animated/my-way.svg)
 
 <p align="center">
   <a href="https://youtu.be/JYS_pOhiHEA?si=0qsuTaiakxEuORXi"><img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=18&pause=1200&color=00FF41&center=true&width=700&lines=SHOW+ME+THE+FIRE+AND+I+WILL+EMBRACE+IT+WITHOUT+CONDITIONS_" alt="My Way motto"/></a>
