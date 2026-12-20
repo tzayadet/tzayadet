@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="336" height="36" viewBox="0 0 336 36" role="img" aria-label="VERITAS EX BELLUM">
+  <defs><linearGradient id="panel" x1="0" x2="1"><stop stop-color="#10241A"/><stop offset=".58" stop-color="#080F11"/><stop offset="1" stop-color="#0B1C13"/></linearGradient></defs>
+  <path d="M9 .75H323L335.25 13V27L327 35.25H9L.75 27V9Z" fill="url(#panel)" stroke="#57CF85" stroke-opacity=".62" stroke-width="1.5"/>
+  <path d="M1 9V27M9 1.5h29M306 34.5h21" stroke="#00FF41" stroke-width="1.6" fill="none"/>
+  <g color="#70F3A2" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M23 5 35 18 23 31 11 18zM23 10l7 8-7 8-7-8z"/><path d="M23 15v6m-3-3h6"/></g>
+  <path d="M43 7v22" stroke="#57CF85" stroke-opacity=".35"/>
+  <text x="52" y="23" fill="#E0FFE6" font-family="Consolas,Liberation Mono,DejaVu Sans Mono,monospace" font-size="12.8" font-weight="700" letter-spacing=".1">VERITAS EX BELLUM</text>
+  <path d="M315 16h2m4 0h2m4 0h2m-14 4h2m4 0h2m4 0h2" stroke="#57CF85" stroke-opacity=".62" stroke-linecap="round"/>
+</svg>
