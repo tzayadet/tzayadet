@@ -792,58 +792,18 @@ Projects focused on security assessment, intelligence, defensive engineering, co
       <p align="center"><a href="https://youtu.be/F9_2KQc8meU?si=8JPPipBdk31hvx1t"><img src="https://raw.githubusercontent.com/tzayadet/profile/main/faith.gif" width="100%" alt="My Way original artwork"/></a></p>
     </td>
     <td width="60%" valign="middle">
-      <p><img src="assets/visual/details/labels/curiosity.svg" alt="CURIOSITY"/><br/><i>asking better questions,<br/>and understanding how systems behave.</i></p>
-      <p><img src="assets/visual/details/labels/evidence.svg" alt="EVIDENCE"/><br/><i>testing assumptions,<br/>and documenting what the evidence shows.</i></p>
-      <p><img src="assets/visual/details/labels/discipline.svg" alt="DISCIPLINE"/><br/><i>consistent practice,<br/>clear thinking and continuous improvement.</i></p>
-      <p><img src="assets/visual/details/labels/teamwork.svg" alt="TEAMWORK"/><br/><i>sharing knowledge,<br/>communicating clearly and taking responsibility.</i></p>
+      <p><img src="assets/visual/details/labels/code-know-the-unknown.svg" alt="KNOW THE UNKNOWN" width="336"/><br/><i>Information is a weapon. Understanding is power.</i></p>
+      <p><img src="assets/visual/details/labels/code-question-everything.svg" alt="QUESTION EVERYTHING" width="336"/><br/><i>Trust is earned. Evidence is verified.</i></p>
+      <p><img src="assets/visual/details/labels/code-adapt-outthink-overcome.svg" alt="ADAPT. OUTTHINK. OVERCOME." width="336"/><br/><i>There is always another way through.</i></p>
+      <p><img src="assets/visual/details/labels/code-stand-by-your-convictions.svg" alt="STAND BY YOUR CONVICTIONS" width="336"/><br/><i>Know what you fight for. Never fight merely to be known.</i></p>
+      <p><img src="assets/visual/details/labels/code-veritas-ex-bellum.svg" alt="VERITAS EX BELLUM" width="336"/><br/><i>In chaos, seek truth. In uncertainty, retain control.</i></p>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tzayadet/tzayadet/main/assets/visual/motto-code.svg" alt="Personal motto"/>
+  <img src="assets/visual/code-closing-motto.svg" width="100%" alt="I do not fear the unknown. I intend to understand it."/>
 </p>
-
-<details>
-  <summary><img src="assets/visual/details/labels/profile-snapshot-python.svg" alt="PROFILE SNAPSHOT · PYTHON"/></summary>
-
-```python
-from dataclasses import dataclass
-
-
-@dataclass(frozen=True)
-class CybersecurityProfile:
-    """A concise snapshot of my technical focus and professional background."""
-
-    handle: str = "tzayadet"
-    focus_areas: tuple[str, ...] = (
-        "Penetration testing and offensive security",
-        "Red Team methodologies and security testing",
-        "Threat intelligence, cyber intelligence and OSINT",
-        "Python automation and security tooling",
-        "Systems, networks, cloud security and GRC",
-    )
-    background: tuple[str, ...] = (
-        "Systems administration",
-        "Cybersecurity and governance",
-        "Psychology and human factors",
-    )
-    approach: str = "Evidence-driven, methodical and collaborative"
-
-    def summary(self) -> dict[str, object]:
-        return {
-            "profile": self.handle,
-            "focus": self.focus_areas,
-            "background": self.background,
-            "approach": self.approach,
-        }
-
-
-profile = CybersecurityProfile()
-print(profile.summary())
-```
-
-</details>
 
 ---
 
