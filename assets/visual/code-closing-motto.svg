@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="82" viewBox="0 0 900 82" role="img" aria-label="I do not fear the unknown. I intend to understand it.">
+<defs><linearGradient id="g"><stop stop-color="#040A07"/><stop offset=".5" stop-color="#13251B"/><stop offset="1" stop-color="#040A07"/></linearGradient></defs>
+<path d="M18 1H882L899 18V64L882 81H18L1 64V18Z" fill="url(#g)" stroke="#00FF41" stroke-opacity=".5" stroke-width="1.5"/>
+<path d="M2 18V64L18 80h80M802 2h80l16 16v46" fill="none" stroke="#00FF41" stroke-width="2"/>
+<path d="M25 25h9m-4.5-4.5v9M866 57h9m-4.5-4.5v9" stroke="#00FF41" stroke-opacity=".7"/>
+<text x="450" y="34" text-anchor="middle" fill="#D6F9DB" font-family="Consolas,Liberation Mono,monospace" font-size="18" letter-spacing="1">I DO NOT FEAR THE UNKNOWN.</text>
+<text x="450" y="59" text-anchor="middle" fill="#00FF41" font-family="Consolas,Liberation Mono,monospace" font-size="18" font-weight="700" letter-spacing="1">I INTEND TO UNDERSTAND IT.</text>
+</svg>
